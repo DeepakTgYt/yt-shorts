@@ -32,7 +32,8 @@
   "https://t.me/Bihar_Job_Notification_Quiz/284",
   "https://t.me/Railway_Job_Notification_Quiz/313",
   "https://t.me/SSC_Job_Alert/324",
-  "https://t.me/SSC_Job_Alert/341"
+  "https://t.me/SSC_Job_Alert/341",
+  "https://t.me/Bihar_Job_Notification_Quiz/311"
  ],
  "used_q": [
   82,
@@ -499,6 +500,18 @@
     "deo",
     "gims",
     "mts"
+   ],
+   "t": "2026-11-29"
+  },
+  {
+   "n": 147,
+   "w": [
+    "147",
+    "agriculture",
+    "assistant",
+    "bihar",
+    "bpsc",
+    "director"
    ],
    "t": "2026-11-29"
   }
@@ -1266,10 +1279,16 @@
    "railway",
    "JJt3u-h4ZZc",
    "classic"
+  ],
+  [
+   "2026-11-29T15:37+05:30",
+   "vacancy",
+   "bihar",
+   "4eG6UpJT9-w",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-11-22 20:30",
   "2026-11-23 07:30",
   "2026-11-23 09:00",
   "2026-11-23 10:30",
@@ -1328,9 +1347,10 @@
   "2026-11-29 09:00",
   "2026-11-29 10:30",
   "2026-11-29 12:00",
-  "2026-11-29 13:30"
+  "2026-11-29 13:30",
+  "2026-11-29 15:30"
  ],
- "n": 106,
+ "n": 107,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
