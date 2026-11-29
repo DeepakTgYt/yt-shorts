@@ -31,7 +31,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/279",
   "https://t.me/Bihar_Job_Notification_Quiz/284",
   "https://t.me/Railway_Job_Notification_Quiz/313",
-  "https://t.me/SSC_Job_Alert/324"
+  "https://t.me/SSC_Job_Alert/324",
+  "https://t.me/SSC_Job_Alert/341"
  ],
  "used_q": [
   82,
@@ -489,6 +490,15 @@
     "walkin"
    ],
    "t": "2026-11-28"
+  },
+  {
+   "n": 6,
+   "w": [
+    "deo",
+    "gims",
+    "mts"
+   ],
+   "t": "2026-11-29"
   }
  ],
  "log": [
@@ -1233,10 +1243,16 @@
    "bihar",
    "EFBj2l7bZ7M",
    "paper"
+  ],
+  [
+   "2026-11-29T10:40+05:30",
+   "vacancy",
+   "ssc",
+   "Dm4qtk1rhQE",
+   "bold"
   ]
  ],
  "slots": [
-  "2026-11-22 15:30",
   "2026-11-22 17:30",
   "2026-11-22 19:00",
   "2026-11-22 20:30",
@@ -1295,9 +1311,10 @@
   "2026-11-28 19:00",
   "2026-11-28 20:30",
   "2026-11-29 07:30",
-  "2026-11-29 09:00"
+  "2026-11-29 09:00",
+  "2026-11-29 10:30"
  ],
- "n": 103,
+ "n": 104,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
