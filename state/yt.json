@@ -33,7 +33,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/313",
   "https://t.me/SSC_Job_Alert/324",
   "https://t.me/SSC_Job_Alert/341",
-  "https://t.me/Bihar_Job_Notification_Quiz/311"
+  "https://t.me/Bihar_Job_Notification_Quiz/311",
+  "https://t.me/SSC_Job_Alert/354"
  ],
  "used_q": [
   82,
@@ -522,6 +523,22 @@
     "director"
    ],
    "t": "2026-11-29"
+  },
+  {
+   "n": 0,
+   "w": [
+    "2025",
+    "cbic",
+    "cbn",
+    "examination",
+    "final",
+    "havaldar",
+    "multi",
+    "non",
+    "tasking",
+    "technical"
+   ],
+   "t": "2026-11-30"
   }
  ],
  "log": [
@@ -1350,10 +1367,16 @@
    "bihar",
    "EkKSDbMJy7I",
    "ocean"
+  ],
+  [
+   "2026-11-30T15:36+05:30",
+   "vacancy",
+   "ssc",
+   "NK31COrCp2U",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-11-23 20:30",
   "2026-11-24 07:30",
   "2026-11-24 09:00",
   "2026-11-24 10:30",
@@ -1412,9 +1435,10 @@
   "2026-11-30 09:00",
   "2026-11-30 10:30",
   "2026-11-30 12:00",
-  "2026-11-30 13:30"
+  "2026-11-30 13:30",
+  "2026-11-30 15:30"
  ],
- "n": 115,
+ "n": 116,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
