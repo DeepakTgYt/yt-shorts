@@ -36,7 +36,8 @@
   "https://t.me/Bihar_Job_Notification_Quiz/311",
   "https://t.me/SSC_Job_Alert/354",
   "https://t.me/Bihar_Job_Notification_Quiz/325",
-  "https://t.me/Railway_Job_Notification_Quiz/340"
+  "https://t.me/Railway_Job_Notification_Quiz/340",
+  "https://t.me/SSC_Job_Alert/371"
  ],
  "used_q": [
   82,
@@ -571,6 +572,19 @@
     "railway",
     "rrc",
     "scouts"
+   ],
+   "t": "2026-12-01"
+  },
+  {
+   "n": 2,
+   "w": [
+    "aiims",
+    "bhubaneswar",
+    "mts",
+    "project",
+    "research",
+    "scientist",
+    "walkin"
    ],
    "t": "2026-12-01"
   }
@@ -1464,10 +1478,16 @@
    "army",
    "l9ll-XPO_Js",
    "bold"
+  ],
+  [
+   "2026-12-01T15:43+05:30",
+   "vacancy",
+   "ssc",
+   "BOxqtncWNvE",
+   "ocean"
   ]
  ],
  "slots": [
-  "2026-11-24 20:30",
   "2026-11-25 07:30",
   "2026-11-25 09:00",
   "2026-11-25 10:30",
@@ -1526,9 +1546,10 @@
   "2026-12-01 09:00",
   "2026-12-01 10:30",
   "2026-12-01 12:00",
-  "2026-12-01 13:30"
+  "2026-12-01 13:30",
+  "2026-12-01 15:30"
  ],
- "n": 124,
+ "n": 125,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
