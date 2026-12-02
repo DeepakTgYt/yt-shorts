@@ -40,7 +40,8 @@
   "https://t.me/SSC_Job_Alert/371",
   "https://t.me/Army_Agniveer_Bharti_Alert/345",
   "https://t.me/Bihar_Job_Notification_Quiz/339",
-  "https://t.me/Railway_Job_Notification_Quiz/377"
+  "https://t.me/Railway_Job_Notification_Quiz/377",
+  "https://t.me/SSC_Job_Alert/401"
  ],
  "used_q": [
   82,
@@ -628,6 +629,19 @@
     "out",
     "railway",
     "trainee"
+   ],
+   "t": "2026-12-02"
+  },
+  {
+   "n": 21,
+   "w": [
+    "ctcri",
+    "icar",
+    "mts",
+    "multi",
+    "offline",
+    "staff",
+    "tasking"
    ],
    "t": "2026-12-02"
   }
@@ -1605,10 +1619,16 @@
    "army",
    "iEXsijtIrO8",
    "classic"
+  ],
+  [
+   "2026-12-02T20:46+05:30",
+   "vacancy",
+   "ssc",
+   "_soDRL1Vtrk",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-11-26 10:30",
   "2026-11-26 12:00",
   "2026-11-26 13:30",
   "2026-11-26 15:30",
@@ -1667,9 +1687,10 @@
   "2026-12-02 13:30",
   "2026-12-02 15:30",
   "2026-12-02 17:30",
-  "2026-12-02 19:00"
+  "2026-12-02 19:00",
+  "2026-12-02 20:30"
  ],
- "n": 136,
+ "n": 137,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
