@@ -41,7 +41,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/345",
   "https://t.me/Bihar_Job_Notification_Quiz/339",
   "https://t.me/Railway_Job_Notification_Quiz/377",
-  "https://t.me/SSC_Job_Alert/401"
+  "https://t.me/SSC_Job_Alert/401",
+  "https://t.me/Army_Agniveer_Bharti_Alert/350"
  ],
  "used_q": [
   82,
@@ -646,6 +647,18 @@
     "tasking"
    ],
    "t": "2026-12-02"
+  },
+  {
+   "n": 394,
+   "w": [
+    "394",
+    "nda",
+    "notification",
+    "out",
+    "upsc",
+    "vacancies"
+   ],
+   "t": "2026-12-03"
   }
  ],
  "log": [
@@ -1642,10 +1655,16 @@
    "bihar",
    "9q5gnjPTaFg",
    "bold"
+  ],
+  [
+   "2026-12-03T10:41+05:30",
+   "vacancy",
+   "army",
+   "BHkKsk7nnYQ",
+   "ocean"
   ]
  ],
  "slots": [
-  "2026-11-26 15:30",
   "2026-11-26 17:30",
   "2026-11-26 19:00",
   "2026-11-26 20:30",
@@ -1704,9 +1723,10 @@
   "2026-12-02 19:00",
   "2026-12-02 20:30",
   "2026-12-03 07:30",
-  "2026-12-03 09:00"
+  "2026-12-03 09:00",
+  "2026-12-03 10:30"
  ],
- "n": 139,
+ "n": 140,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
