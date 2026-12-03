@@ -42,7 +42,8 @@
   "https://t.me/Bihar_Job_Notification_Quiz/339",
   "https://t.me/Railway_Job_Notification_Quiz/377",
   "https://t.me/SSC_Job_Alert/401",
-  "https://t.me/Army_Agniveer_Bharti_Alert/350"
+  "https://t.me/Army_Agniveer_Bharti_Alert/350",
+  "https://t.me/Bihar_Job_Notification_Quiz/355"
  ],
  "used_q": [
   82,
@@ -659,6 +660,16 @@
     "out",
     "upsc",
     "vacancies"
+   ],
+   "t": "2026-12-03"
+  },
+  {
+   "n": 12,
+   "w": [
+    "associate",
+    "bihar",
+    "bpsc",
+    "professors"
    ],
    "t": "2026-12-03"
   }
@@ -1678,10 +1689,16 @@
    "railway",
    "obASJYQ26qg",
    "neon"
+  ],
+  [
+   "2026-12-03T15:41+05:30",
+   "vacancy",
+   "bihar",
+   "ukjR6nbL-xU",
+   "paper"
   ]
  ],
  "slots": [
-  "2026-11-26 20:30",
   "2026-11-27 07:30",
   "2026-11-27 09:00",
   "2026-11-27 10:30",
@@ -1740,9 +1757,10 @@
   "2026-12-03 09:00",
   "2026-12-03 10:30",
   "2026-12-03 12:00",
-  "2026-12-03 13:30"
+  "2026-12-03 13:30",
+  "2026-12-03 15:30"
  ],
- "n": 142,
+ "n": 143,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
