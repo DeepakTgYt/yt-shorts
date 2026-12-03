@@ -43,7 +43,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/377",
   "https://t.me/SSC_Job_Alert/401",
   "https://t.me/Army_Agniveer_Bharti_Alert/350",
-  "https://t.me/Bihar_Job_Notification_Quiz/355"
+  "https://t.me/Bihar_Job_Notification_Quiz/355",
+  "https://t.me/Railway_Job_Notification_Quiz/393"
  ],
  "used_q": [
   82,
@@ -672,6 +673,15 @@
     "bihar",
     "bpsc",
     "professors"
+   ],
+   "t": "2026-12-03"
+  },
+  {
+   "n": 8,
+   "w": [
+    "group",
+    "ncr",
+    "rrc"
    ],
    "t": "2026-12-03"
   }
@@ -1712,10 +1722,16 @@
    "ssc",
    "Pccc481Rzm4",
    "ocean"
+  ],
+  [
+   "2026-12-03T20:42+05:30",
+   "vacancy",
+   "railway",
+   "-57L62JKIvE",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-11-27 10:30",
   "2026-11-27 12:00",
   "2026-11-27 13:30",
   "2026-11-27 15:30",
@@ -1774,9 +1790,10 @@
   "2026-12-03 13:30",
   "2026-12-03 15:30",
   "2026-12-03 17:30",
-  "2026-12-03 19:00"
+  "2026-12-03 19:00",
+  "2026-12-03 20:30"
  ],
- "n": 145,
+ "n": 146,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
