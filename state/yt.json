@@ -44,7 +44,8 @@
   "https://t.me/SSC_Job_Alert/401",
   "https://t.me/Army_Agniveer_Bharti_Alert/350",
   "https://t.me/Bihar_Job_Notification_Quiz/355",
-  "https://t.me/Railway_Job_Notification_Quiz/393"
+  "https://t.me/Railway_Job_Notification_Quiz/393",
+  "https://t.me/SSC_Job_Alert/406"
  ],
  "used_q": [
   82,
@@ -686,6 +687,17 @@
     "rrc"
    ],
    "t": "2026-12-03"
+  },
+  {
+   "n": 11,
+   "w": [
+    "group",
+    "mts",
+    "nsktu",
+    "tirupati",
+    "udc"
+   ],
+   "t": "2026-12-04"
   }
  ],
  "log": [
@@ -1745,10 +1757,16 @@
    "army",
    "hmW-RT-DQwY",
    "paper"
+  ],
+  [
+   "2026-12-04T10:43+05:30",
+   "vacancy",
+   "ssc",
+   "hRcg4S6dGzA",
+   "bold"
   ]
  ],
  "slots": [
-  "2026-11-27 15:30",
   "2026-11-27 17:30",
   "2026-11-27 19:00",
   "2026-11-27 20:30",
@@ -1807,9 +1825,10 @@
   "2026-12-03 19:00",
   "2026-12-03 20:30",
   "2026-12-04 07:30",
-  "2026-12-04 09:00"
+  "2026-12-04 09:00",
+  "2026-12-04 10:30"
  ],
- "n": 148,
+ "n": 149,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
