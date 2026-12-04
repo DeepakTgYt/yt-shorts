@@ -45,7 +45,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/350",
   "https://t.me/Bihar_Job_Notification_Quiz/355",
   "https://t.me/Railway_Job_Notification_Quiz/393",
-  "https://t.me/SSC_Job_Alert/406"
+  "https://t.me/SSC_Job_Alert/406",
+  "https://t.me/Army_Agniveer_Bharti_Alert/380"
  ],
  "used_q": [
   82,
@@ -698,6 +699,19 @@
     "nsktu",
     "tirupati",
     "udc"
+   ],
+   "t": "2026-12-04"
+  },
+  {
+   "n": 435,
+   "w": [
+    "435",
+    "assistant",
+    "cum",
+    "laboratory",
+    "odisha",
+    "ssb",
+    "storekeeper"
    ],
    "t": "2026-12-04"
   }
@@ -1780,10 +1794,16 @@
    "bihar",
    "LWfeqMTkLkY",
    "classic"
+  ],
+  [
+   "2026-12-04T15:44+05:30",
+   "vacancy",
+   "army",
+   "HrdvWfF-Iis",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-11-27 20:30",
   "2026-11-28 07:30",
   "2026-11-28 09:00",
   "2026-11-28 10:30",
@@ -1842,9 +1862,10 @@
   "2026-12-04 09:00",
   "2026-12-04 10:30",
   "2026-12-04 12:00",
-  "2026-12-04 13:30"
+  "2026-12-04 13:30",
+  "2026-12-04 15:30"
  ],
- "n": 151,
+ "n": 152,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
