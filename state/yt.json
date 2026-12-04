@@ -46,7 +46,9 @@
   "https://t.me/Bihar_Job_Notification_Quiz/355",
   "https://t.me/Railway_Job_Notification_Quiz/393",
   "https://t.me/SSC_Job_Alert/406",
-  "https://t.me/Army_Agniveer_Bharti_Alert/380"
+  "https://t.me/Army_Agniveer_Bharti_Alert/380",
+  "https://t.me/Army_Agniveer_Bharti_Alert/392",
+  "https://t.me/Army_Agniveer_Bharti_Alert/386"
  ],
  "used_q": [
   82,
@@ -714,6 +716,19 @@
     "odisha",
     "ssb",
     "storekeeper"
+   ],
+   "t": "2026-12-04"
+  },
+  {
+   "n": 30,
+   "w": [
+    "asi",
+    "constable",
+    "crpf",
+    "head",
+    "ministerial",
+    "offline",
+    "stenographer"
    ],
    "t": "2026-12-04"
   }
@@ -1817,10 +1832,16 @@
    "railway",
    "7TMOCxifISQ",
    "bold"
+  ],
+  [
+   "2026-12-04T20:39+05:30",
+   "vacancy",
+   "army",
+   "F96KS2mryNU",
+   "ocean"
   ]
  ],
  "slots": [
-  "2026-11-28 10:30",
   "2026-11-28 12:00",
   "2026-11-28 13:30",
   "2026-11-28 15:30",
@@ -1879,9 +1900,10 @@
   "2026-12-04 13:30",
   "2026-12-04 15:30",
   "2026-12-04 17:30",
-  "2026-12-04 19:00"
+  "2026-12-04 19:00",
+  "2026-12-04 20:30"
  ],
- "n": 154,
+ "n": 155,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
