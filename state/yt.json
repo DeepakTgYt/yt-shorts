@@ -50,7 +50,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/392",
   "https://t.me/Army_Agniveer_Bharti_Alert/386",
   "https://t.me/Railway_Job_Notification_Quiz/412",
-  "https://t.me/Railway_Job_Notification_Quiz/411"
+  "https://t.me/Railway_Job_Notification_Quiz/411",
+  "https://t.me/Army_Agniveer_Bharti_Alert/405"
  ],
  "used_q": [
   82,
@@ -163,7 +164,8 @@
   7,
   401,
   222,
-  21
+  21,
+  377
  ],
  "fps": [
   {
@@ -1896,10 +1898,16 @@
    "army",
    "eLmHZ-kW6WE",
    "ocean"
+  ],
+  [
+   "2026-12-05T15:37+05:30",
+   "quiz",
+   "ssc",
+   "-l3miADg0IE",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-11-28 20:30",
   "2026-11-29 07:30",
   "2026-11-29 09:00",
   "2026-11-29 10:30",
@@ -1958,9 +1966,10 @@
   "2026-12-05 09:00",
   "2026-12-05 10:30",
   "2026-12-05 12:00",
-  "2026-12-05 13:30"
+  "2026-12-05 13:30",
+  "2026-12-05 15:30"
  ],
- "n": 160,
+ "n": 161,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
