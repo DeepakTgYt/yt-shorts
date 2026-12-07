@@ -52,7 +52,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/412",
   "https://t.me/Railway_Job_Notification_Quiz/411",
   "https://t.me/Army_Agniveer_Bharti_Alert/405",
-  "https://t.me/Army_Agniveer_Bharti_Alert/455"
+  "https://t.me/Army_Agniveer_Bharti_Alert/455",
+  "https://t.me/Bihar_Job_Notification_Quiz/460"
  ],
  "used_q": [
   82,
@@ -785,6 +786,18 @@
     "commandant",
     "guard",
     "indian"
+   ],
+   "t": "2026-12-07"
+  },
+  {
+   "n": 4,
+   "w": [
+    "arts",
+    "bihar",
+    "bpsc",
+    "culture",
+    "district",
+    "officer"
    ],
    "t": "2026-12-07"
   }
@@ -2077,10 +2090,16 @@
    "ssc",
    "wQosciV1dqk",
    "classic"
+  ],
+  [
+   "2026-12-07T20:45+05:30",
+   "vacancy",
+   "bihar",
+   "kLxyBJm_kpw",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-12-01 10:30",
   "2026-12-01 12:00",
   "2026-12-01 13:30",
   "2026-12-01 15:30",
@@ -2139,9 +2158,10 @@
   "2026-12-07 13:30",
   "2026-12-07 15:30",
   "2026-12-07 17:30",
-  "2026-12-07 19:00"
+  "2026-12-07 19:00",
+  "2026-12-07 20:30"
  ],
- "n": 181,
+ "n": 182,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
