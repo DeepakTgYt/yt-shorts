@@ -55,7 +55,9 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/455",
   "https://t.me/Bihar_Job_Notification_Quiz/460",
   "https://t.me/Bihar_Job_Notification_Quiz/462",
-  "https://t.me/Bihar_Job_Notification_Quiz/461"
+  "https://t.me/Bihar_Job_Notification_Quiz/461",
+  "https://t.me/SSC_Job_Alert/505",
+  "https://t.me/SSC_Job_Alert/517"
  ],
  "used_q": [
   82,
@@ -820,6 +822,16 @@
     "excavation",
     "exploration",
     "officer"
+   ],
+   "t": "2026-12-08"
+  },
+  {
+   "n": 9,
+   "w": [
+    "cwc",
+    "grade",
+    "offline",
+    "stenographer"
    ],
    "t": "2026-12-08"
   }
@@ -2175,10 +2187,16 @@
    "railway",
    "clCDDZMd1k4",
    "ocean"
+  ],
+  [
+   "2026-12-08T20:42+05:30",
+   "vacancy",
+   "ssc",
+   "6uVY44iWaGs",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-12-02 10:30",
   "2026-12-02 12:00",
   "2026-12-02 13:30",
   "2026-12-02 15:30",
@@ -2237,9 +2255,10 @@
   "2026-12-08 13:30",
   "2026-12-08 15:30",
   "2026-12-08 17:30",
-  "2026-12-08 19:00"
+  "2026-12-08 19:00",
+  "2026-12-08 20:30"
  ],
- "n": 190,
+ "n": 191,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
