@@ -57,7 +57,8 @@
   "https://t.me/Bihar_Job_Notification_Quiz/462",
   "https://t.me/Bihar_Job_Notification_Quiz/461",
   "https://t.me/SSC_Job_Alert/505",
-  "https://t.me/SSC_Job_Alert/517"
+  "https://t.me/SSC_Job_Alert/517",
+  "https://t.me/Railway_Job_Notification_Quiz/487"
  ],
  "used_q": [
   82,
@@ -836,6 +837,22 @@
     "stenographer"
    ],
    "t": "2026-12-08"
+  },
+  {
+   "n": 0,
+   "w": [
+    "download",
+    "eligibility",
+    "eligible",
+    "ineligible",
+    "list",
+    "out",
+    "part",
+    "pdf",
+    "quota",
+    "rrc"
+   ],
+   "t": "2026-12-09"
   }
  ],
  "log": [
@@ -2210,10 +2227,16 @@
    "ssc",
    "3rnJMEX3Oyo",
    "paper"
+  ],
+  [
+   "2026-12-09T10:40+05:30",
+   "vacancy",
+   "railway",
+   "ilWPJ1OTUYI",
+   "bold"
   ]
  ],
  "slots": [
-  "2026-12-02 15:30",
   "2026-12-02 17:30",
   "2026-12-02 19:00",
   "2026-12-02 20:30",
@@ -2272,9 +2295,10 @@
   "2026-12-08 19:00",
   "2026-12-08 20:30",
   "2026-12-09 07:30",
-  "2026-12-09 09:00"
+  "2026-12-09 09:00",
+  "2026-12-09 10:30"
  ],
- "n": 193,
+ "n": 194,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
