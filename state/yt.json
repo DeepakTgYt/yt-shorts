@@ -58,7 +58,8 @@
   "https://t.me/Bihar_Job_Notification_Quiz/461",
   "https://t.me/SSC_Job_Alert/505",
   "https://t.me/SSC_Job_Alert/517",
-  "https://t.me/Railway_Job_Notification_Quiz/487"
+  "https://t.me/Railway_Job_Notification_Quiz/487",
+  "https://t.me/Army_Agniveer_Bharti_Alert/493"
  ],
  "used_q": [
   82,
@@ -853,6 +854,16 @@
     "pdf",
     "quota",
     "rrc"
+   ],
+   "t": "2026-12-09"
+  },
+  {
+   "n": 7,
+   "w": [
+    "assistant",
+    "cisf",
+    "commandant",
+    "upsc"
    ],
    "t": "2026-12-09"
   }
@@ -2250,10 +2261,16 @@
    "army",
    "JAY-49e_Np4",
    "classic"
+  ],
+  [
+   "2026-12-09T15:39+05:30",
+   "vacancy",
+   "army",
+   "9lzjaaABZ80",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-12-02 20:30",
   "2026-12-03 07:30",
   "2026-12-03 09:00",
   "2026-12-03 10:30",
@@ -2312,9 +2329,10 @@
   "2026-12-09 09:00",
   "2026-12-09 10:30",
   "2026-12-09 12:00",
-  "2026-12-09 13:30"
+  "2026-12-09 13:30",
+  "2026-12-09 15:30"
  ],
- "n": 196,
+ "n": 197,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
