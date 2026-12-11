@@ -62,7 +62,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/493",
   "https://t.me/Bihar_Job_Notification_Quiz/495",
   "https://t.me/Railway_Job_Notification_Quiz/540",
-  "https://t.me/Army_Agniveer_Bharti_Alert/547"
+  "https://t.me/Army_Agniveer_Bharti_Alert/547",
+  "https://t.me/Bihar_Job_Notification_Quiz/566"
  ],
  "used_q": [
   82,
@@ -919,6 +920,15 @@
    "n": 0,
    "w": [
     "afcat"
+   ],
+   "t": "2026-12-11"
+  },
+  {
+   "n": 92,
+   "w": [
+    "biada",
+    "bihar",
+    "various"
    ],
    "t": "2026-12-11"
   }
@@ -2463,10 +2473,16 @@
    "ssc",
    "uDir9B0CNrw",
    "neon"
+  ],
+  [
+   "2026-12-11T20:38+05:30",
+   "vacancy",
+   "bihar",
+   "ZlSLkeY7zas",
+   "paper"
   ]
  ],
  "slots": [
-  "2026-12-05 10:30",
   "2026-12-05 12:00",
   "2026-12-05 13:30",
   "2026-12-05 15:30",
@@ -2525,9 +2541,10 @@
   "2026-12-11 13:30",
   "2026-12-11 15:30",
   "2026-12-11 17:30",
-  "2026-12-11 19:00"
+  "2026-12-11 19:00",
+  "2026-12-11 20:30"
  ],
- "n": 217,
+ "n": 218,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
