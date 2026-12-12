@@ -63,7 +63,8 @@
   "https://t.me/Bihar_Job_Notification_Quiz/495",
   "https://t.me/Railway_Job_Notification_Quiz/540",
   "https://t.me/Army_Agniveer_Bharti_Alert/547",
-  "https://t.me/Bihar_Job_Notification_Quiz/566"
+  "https://t.me/Bihar_Job_Notification_Quiz/566",
+  "https://t.me/SSC_Job_Alert/608"
  ],
  "used_q": [
   82,
@@ -933,6 +934,17 @@
     "various"
    ],
    "t": "2026-12-11"
+  },
+  {
+   "n": 6,
+   "w": [
+    "abvims",
+    "deo",
+    "hospital",
+    "mts",
+    "rml"
+   ],
+   "t": "2026-12-12"
   }
  ],
  "log": [
@@ -2496,10 +2508,16 @@
    "army",
    "sOpS-IbERg0",
    "ocean"
+  ],
+  [
+   "2026-12-12T10:41+05:30",
+   "vacancy",
+   "ssc",
+   "6t7p_2S6y2M",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-12-05 15:30",
   "2026-12-05 17:30",
   "2026-12-05 19:00",
   "2026-12-05 20:30",
@@ -2558,9 +2576,10 @@
   "2026-12-11 19:00",
   "2026-12-11 20:30",
   "2026-12-12 07:30",
-  "2026-12-12 09:00"
+  "2026-12-12 09:00",
+  "2026-12-12 10:30"
  ],
- "n": 220,
+ "n": 221,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
