@@ -701,6 +701,14 @@
    "ZYnF3xzH_to",
    "https://t.me/Railway_Job_Notification_Quiz/589",
    1688
+  ],
+  [
+   "2026-12-12 14:42",
+   "set",
+   "railway",
+   "WelkuTES8as",
+   "set 22",
+   10
   ]
  ],
  "set_used": [
@@ -1043,10 +1051,20 @@
   203,
   195,
   161,
-  676
+  676,
+  638,
+  641,
+  653,
+  651,
+  639,
+  648,
+  631,
+  659,
+  661,
+  665
  ],
  "set_no": {
-  "railway": 21,
+  "railway": 22,
   "ssc": 21,
   "army": 21,
   "bihar": 20
