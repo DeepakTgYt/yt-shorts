@@ -69,7 +69,9 @@
   "https://t.me/Railway_Job_Notification_Quiz/590",
   "https://t.me/Army_Agniveer_Bharti_Alert/558",
   "https://t.me/SSC_Job_Alert/614",
-  "https://t.me/SSC_Job_Alert/630"
+  "https://t.me/SSC_Job_Alert/630",
+  "https://t.me/Railway_Job_Notification_Quiz/610",
+  "https://t.me/Railway_Job_Notification_Quiz/609"
  ],
  "used_q": [
   82,
@@ -1002,6 +1004,21 @@
     "jodhpur",
     "mts",
     "walkin"
+   ],
+   "t": "2026-12-13"
+  },
+  {
+   "n": 0,
+   "w": [
+    "cbt",
+    "graduate",
+    "level",
+    "link",
+    "mock",
+    "ntpc",
+    "rrb",
+    "test",
+    "updated"
    ],
    "t": "2026-12-13"
   }
@@ -2658,10 +2675,16 @@
    "ssc",
    "ZCs6yuEB9_A",
    "paper"
+  ],
+  [
+   "2026-12-13T15:36+05:30",
+   "vacancy",
+   "railway",
+   "Wd4TuNl9olg",
+   "bold"
   ]
  ],
  "slots": [
-  "2026-12-06 20:30",
   "2026-12-07 07:30",
   "2026-12-07 09:00",
   "2026-12-07 10:30",
@@ -2720,9 +2743,10 @@
   "2026-12-13 09:00",
   "2026-12-13 10:30",
   "2026-12-13 12:00",
-  "2026-12-13 13:30"
+  "2026-12-13 13:30",
+  "2026-12-13 15:30"
  ],
- "n": 233,
+ "n": 234,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
