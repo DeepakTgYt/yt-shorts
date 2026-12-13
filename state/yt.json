@@ -68,7 +68,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/589",
   "https://t.me/Railway_Job_Notification_Quiz/590",
   "https://t.me/Army_Agniveer_Bharti_Alert/558",
-  "https://t.me/SSC_Job_Alert/614"
+  "https://t.me/SSC_Job_Alert/614",
+  "https://t.me/SSC_Job_Alert/630"
  ],
  "used_q": [
   82,
@@ -990,6 +991,17 @@
     "offline"
    ],
    "t": "2026-12-12"
+  },
+  {
+   "n": 5,
+   "w": [
+    "aiims",
+    "deo",
+    "jodhpur",
+    "mts",
+    "walkin"
+   ],
+   "t": "2026-12-13"
   }
  ],
  "log": [
@@ -2623,10 +2635,16 @@
    "railway",
    "A3v2d6iX3U0",
    "ocean"
+  ],
+  [
+   "2026-12-13T10:44+05:30",
+   "vacancy",
+   "ssc",
+   "GoQYfaFpRi8",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-12-06 15:30",
   "2026-12-06 17:30",
   "2026-12-06 19:00",
   "2026-12-06 20:30",
@@ -2685,9 +2703,10 @@
   "2026-12-12 19:00",
   "2026-12-12 20:30",
   "2026-12-13 07:30",
-  "2026-12-13 09:00"
+  "2026-12-13 09:00",
+  "2026-12-13 10:30"
  ],
- "n": 230,
+ "n": 231,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
