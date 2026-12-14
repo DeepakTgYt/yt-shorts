@@ -72,7 +72,8 @@
   "https://t.me/SSC_Job_Alert/630",
   "https://t.me/Railway_Job_Notification_Quiz/610",
   "https://t.me/Railway_Job_Notification_Quiz/609",
-  "https://t.me/Army_Agniveer_Bharti_Alert/619"
+  "https://t.me/Army_Agniveer_Bharti_Alert/619",
+  "https://t.me/Railway_Job_Notification_Quiz/641"
  ],
  "used_q": [
   82,
@@ -1041,6 +1042,22 @@
     "indian",
     "navy",
     "tech"
+   ],
+   "t": "2026-12-14"
+  },
+  {
+   "n": 0,
+   "w": [
+    "central",
+    "check",
+    "date",
+    "hockey",
+    "out",
+    "pdf",
+    "powerlifting",
+    "quota",
+    "railway",
+    "revised"
    ],
    "t": "2026-12-14"
   }
@@ -2781,10 +2798,16 @@
    "ssc",
    "xGo3C16M7qk",
    "ocean"
+  ],
+  [
+   "2026-12-14T20:39+05:30",
+   "vacancy",
+   "railway",
+   "eH_Up0-TcFM",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-12-08 10:30",
   "2026-12-08 12:00",
   "2026-12-08 13:30",
   "2026-12-08 15:30",
@@ -2843,9 +2866,10 @@
   "2026-12-14 13:30",
   "2026-12-14 15:30",
   "2026-12-14 17:30",
-  "2026-12-14 19:00"
+  "2026-12-14 19:00",
+  "2026-12-14 20:30"
  ],
- "n": 245,
+ "n": 246,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
