@@ -75,7 +75,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/619",
   "https://t.me/Railway_Job_Notification_Quiz/641",
   "https://t.me/SSC_Job_Alert/683",
-  "https://t.me/SSC_Job_Alert/682"
+  "https://t.me/SSC_Job_Alert/682",
+  "https://t.me/Railway_Job_Notification_Quiz/667"
  ],
  "used_q": [
   82,
@@ -1089,6 +1090,19 @@
     "other",
     "sailor",
     "ssc"
+   ],
+   "t": "2026-12-15"
+  },
+  {
+   "n": 3304,
+   "w": [
+    "3304",
+    "apprentices",
+    "eastern",
+    "electrician",
+    "fitter",
+    "railway",
+    "rrc"
    ],
    "t": "2026-12-15"
   }
@@ -2885,6 +2899,13 @@
    "ssc",
    "F-ZeuSPyEeQ",
    "paper"
+  ],
+  [
+   "2026-12-15T16:22+05:30",
+   "breaking",
+   "railway",
+   "jUlx3wPmnw8",
+   "bold"
   ]
  ],
  "slots": [
@@ -2949,7 +2970,7 @@
   "2026-12-15 13:30",
   "2026-12-15 15:30"
  ],
- "n": 253,
+ "n": 254,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
