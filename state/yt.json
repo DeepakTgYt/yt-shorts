@@ -74,7 +74,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/609",
   "https://t.me/Army_Agniveer_Bharti_Alert/619",
   "https://t.me/Railway_Job_Notification_Quiz/641",
-  "https://t.me/SSC_Job_Alert/683"
+  "https://t.me/SSC_Job_Alert/683",
+  "https://t.me/SSC_Job_Alert/682"
  ],
  "used_q": [
   82,
@@ -1074,6 +1075,20 @@
     "inspector",
     "ldce",
     "sub"
+   ],
+   "t": "2026-12-15"
+  },
+  {
+   "n": 676,
+   "w": [
+    "676",
+    "driver",
+    "goa",
+    "group",
+    "mts",
+    "other",
+    "sailor",
+    "ssc"
    ],
    "t": "2026-12-15"
   }
@@ -2863,10 +2878,16 @@
    "army",
    "shUaBsBkU40",
    "neon"
+  ],
+  [
+   "2026-12-15T15:39+05:30",
+   "vacancy",
+   "ssc",
+   "k2u574XUQJI",
+   "paper"
   ]
  ],
  "slots": [
-  "2026-12-08 20:30",
   "2026-12-09 07:30",
   "2026-12-09 09:00",
   "2026-12-09 10:30",
@@ -2925,9 +2946,10 @@
   "2026-12-15 09:00",
   "2026-12-15 10:30",
   "2026-12-15 12:00",
-  "2026-12-15 13:30"
+  "2026-12-15 13:30",
+  "2026-12-15 15:30"
  ],
- "n": 252,
+ "n": 253,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
