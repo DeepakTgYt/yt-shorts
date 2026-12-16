@@ -76,7 +76,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/641",
   "https://t.me/SSC_Job_Alert/683",
   "https://t.me/SSC_Job_Alert/682",
-  "https://t.me/Railway_Job_Notification_Quiz/667"
+  "https://t.me/Railway_Job_Notification_Quiz/667",
+  "https://t.me/Railway_Job_Notification_Quiz/682"
  ],
  "used_q": [
   82,
@@ -1109,6 +1110,22 @@
     "rrc"
    ],
    "t": "2026-12-15"
+  },
+  {
+   "n": 0,
+   "w": [
+    "chennai",
+    "download",
+    "eligible",
+    "guides",
+    "level",
+    "list",
+    "out",
+    "pdf",
+    "quota",
+    "railway"
+   ],
+   "t": "2026-12-16"
   }
  ],
  "log": [
@@ -2938,10 +2955,16 @@
    "railway",
    "rMA3mrNq5CA",
    "paper"
+  ],
+  [
+   "2026-12-16T10:38+05:30",
+   "vacancy",
+   "railway",
+   "3fnLXn2yN-Q",
+   "bold"
   ]
  ],
  "slots": [
-  "2026-12-09 13:30",
   "2026-12-09 15:30",
   "2026-12-09 17:30",
   "2026-12-09 19:00",
@@ -3000,9 +3023,10 @@
   "2026-12-15 17:30",
   "2026-12-15 19:00",
   "2026-12-16 07:30",
-  "2026-12-16 09:00"
+  "2026-12-16 09:00",
+  "2026-12-16 10:30"
  ],
- "n": 258,
+ "n": 259,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
