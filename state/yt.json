@@ -77,7 +77,8 @@
   "https://t.me/SSC_Job_Alert/683",
   "https://t.me/SSC_Job_Alert/682",
   "https://t.me/Railway_Job_Notification_Quiz/667",
-  "https://t.me/Railway_Job_Notification_Quiz/682"
+  "https://t.me/Railway_Job_Notification_Quiz/682",
+  "https://t.me/Railway_Job_Notification_Quiz/687"
  ],
  "used_q": [
   82,
@@ -1126,6 +1127,14 @@
     "pdf",
     "quota",
     "railway"
+   ],
+   "t": "2026-12-16"
+  },
+  {
+   "n": 0,
+   "w": [
+    "apprentice",
+    "rrc"
    ],
    "t": "2026-12-16"
   }
@@ -2978,10 +2987,16 @@
    "ssc",
    "TAYSJCMux40",
    "classic"
+  ],
+  [
+   "2026-12-16T15:38+05:30",
+   "vacancy",
+   "railway",
+   "vTnR7sSqcwU",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-12-09 19:00",
   "2026-12-09 20:30",
   "2026-12-10 07:30",
   "2026-12-10 09:00",
@@ -3040,9 +3055,10 @@
   "2026-12-16 09:00",
   "2026-12-16 10:30",
   "2026-12-16 12:00",
-  "2026-12-16 13:30"
+  "2026-12-16 13:30",
+  "2026-12-16 15:30"
  ],
- "n": 261,
+ "n": 262,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
