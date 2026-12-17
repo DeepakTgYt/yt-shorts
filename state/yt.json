@@ -79,7 +79,9 @@
   "https://t.me/Railway_Job_Notification_Quiz/667",
   "https://t.me/Railway_Job_Notification_Quiz/682",
   "https://t.me/Railway_Job_Notification_Quiz/687",
-  "https://t.me/SSC_Job_Alert/732"
+  "https://t.me/SSC_Job_Alert/732",
+  "https://t.me/Railway_Job_Notification_Quiz/719",
+  "https://t.me/Railway_Job_Notification_Quiz/718"
  ],
  "used_q": [
   82,
@@ -1155,6 +1157,22 @@
     "rgu"
    ],
    "t": "2026-12-16"
+  },
+  {
+   "n": 0,
+   "w": [
+    "classical",
+    "cultural",
+    "dance",
+    "download",
+    "drama",
+    "eligibility",
+    "list",
+    "out",
+    "pdf",
+    "quota"
+   ],
+   "t": "2026-12-17"
   }
  ],
  "log": [
@@ -3068,10 +3086,16 @@
    "ssc",
    "EzBjzHUi09Y",
    "ocean"
+  ],
+  [
+   "2026-12-17T15:39+05:30",
+   "vacancy",
+   "railway",
+   "L5U4oj0kO88",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-12-10 19:00",
   "2026-12-10 20:30",
   "2026-12-11 07:30",
   "2026-12-11 09:00",
@@ -3130,9 +3154,10 @@
   "2026-12-17 09:00",
   "2026-12-17 10:30",
   "2026-12-17 12:00",
-  "2026-12-17 13:30"
+  "2026-12-17 13:30",
+  "2026-12-17 15:30"
  ],
- "n": 270,
+ "n": 271,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
