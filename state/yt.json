@@ -84,7 +84,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/718",
   "https://t.me/Army_Agniveer_Bharti_Alert/725",
   "https://t.me/Bihar_Job_Notification_Quiz/714",
-  "https://t.me/Bihar_Job_Notification_Quiz/717"
+  "https://t.me/Bihar_Job_Notification_Quiz/717",
+  "https://t.me/Railway_Job_Notification_Quiz/776"
  ],
  "used_q": [
   82,
@@ -1209,6 +1210,18 @@
     "technology"
    ],
    "t": "2026-12-18"
+  },
+  {
+   "n": 0,
+   "w": [
+    "600",
+    "approved",
+    "group",
+    "level",
+    "railway",
+    "vacancies"
+   ],
+   "t": "2026-12-19"
   }
  ],
  "log": [
@@ -3227,10 +3240,16 @@
    "ssc",
    "qOWwPn6o-i0",
    "ocean"
+  ],
+  [
+   "2026-12-19T10:40+05:30",
+   "vacancy",
+   "railway",
+   "nRIA-DKkH8U",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-12-12 13:30",
   "2026-12-12 15:30",
   "2026-12-12 17:30",
   "2026-12-12 19:00",
@@ -3289,9 +3308,10 @@
   "2026-12-18 19:00",
   "2026-12-18 20:30",
   "2026-12-19 07:30",
-  "2026-12-19 09:00"
+  "2026-12-19 09:00",
+  "2026-12-19 10:30"
  ],
- "n": 285,
+ "n": 286,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
