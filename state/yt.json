@@ -85,7 +85,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/725",
   "https://t.me/Bihar_Job_Notification_Quiz/714",
   "https://t.me/Bihar_Job_Notification_Quiz/717",
-  "https://t.me/Railway_Job_Notification_Quiz/776"
+  "https://t.me/Railway_Job_Notification_Quiz/776",
+  "https://t.me/Railway_Job_Notification_Quiz/779"
  ],
  "used_q": [
   82,
@@ -1222,6 +1223,18 @@
     "level",
     "railway",
     "vacancies"
+   ],
+   "t": "2026-12-19"
+  },
+  {
+   "n": 0,
+   "w": [
+    "chandur",
+    "office",
+    "railway",
+    "revenue",
+    "servant",
+    "tehsil"
    ],
    "t": "2026-12-19"
   }
@@ -3263,10 +3276,16 @@
    "army",
    "jI9is_Ddijs",
    "paper"
+  ],
+  [
+   "2026-12-19T15:39+05:30",
+   "vacancy",
+   "railway",
+   "sO8Ti9vhptY",
+   "bold"
   ]
  ],
  "slots": [
-  "2026-12-12 19:00",
   "2026-12-12 20:30",
   "2026-12-13 07:30",
   "2026-12-13 09:00",
@@ -3325,9 +3344,10 @@
   "2026-12-19 09:00",
   "2026-12-19 10:30",
   "2026-12-19 12:00",
-  "2026-12-19 13:30"
+  "2026-12-19 13:30",
+  "2026-12-19 15:30"
  ],
- "n": 288,
+ "n": 289,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
