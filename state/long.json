@@ -918,6 +918,14 @@
    "foQf_IUYads",
    "set 28",
    10
+  ],
+  [
+   "2026-12-19 10:40",
+   "set",
+   "bihar",
+   "yE9TeziylQ0",
+   "set 27",
+   10
   ]
  ],
  "set_used": [
@@ -1150,13 +1158,23 @@
   71,
   1,
   733,
-  745
+  745,
+  143,
+  688,
+  139,
+  104,
+  701,
+  224,
+  184,
+  199,
+  708,
+  132
  ],
  "set_no": {
   "railway": 28,
   "ssc": 28,
   "army": 28,
-  "bihar": 26
+  "bihar": 27
  },
  "playlists": {
   "railway": "PLRkrvp50kgPk",
