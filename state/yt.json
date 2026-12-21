@@ -87,7 +87,8 @@
   "https://t.me/Bihar_Job_Notification_Quiz/717",
   "https://t.me/Railway_Job_Notification_Quiz/776",
   "https://t.me/Railway_Job_Notification_Quiz/779",
-  "https://t.me/Army_Agniveer_Bharti_Alert/804"
+  "https://t.me/Army_Agniveer_Bharti_Alert/804",
+  "https://t.me/Railway_Job_Notification_Quiz/831"
  ],
  "used_q": [
   82,
@@ -1268,6 +1269,22 @@
     "iti",
     "trade",
     "workshop"
+   ],
+   "t": "2026-12-21"
+  },
+  {
+   "n": 0,
+   "w": [
+    "2024",
+    "block",
+    "candidates",
+    "cen",
+    "date",
+    "download",
+    "missed",
+    "out",
+    "pdf",
+    "rrc"
    ],
    "t": "2026-12-21"
   }
@@ -3456,10 +3473,16 @@
    "ssc",
    "QxjGAbKfa7Y",
    "bold"
+  ],
+  [
+   "2026-12-21T20:36+05:30",
+   "vacancy",
+   "railway",
+   "FSKTfowGQlM",
+   "ocean"
   ]
  ],
  "slots": [
-  "2026-12-15 09:00",
   "2026-12-15 10:30",
   "2026-12-15 12:00",
   "2026-12-15 13:30",
@@ -3518,9 +3541,10 @@
   "2026-12-21 13:30",
   "2026-12-21 15:30",
   "2026-12-21 17:30",
-  "2026-12-21 19:00"
+  "2026-12-21 19:00",
+  "2026-12-21 20:30"
  ],
- "n": 309,
+ "n": 310,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
