@@ -89,7 +89,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/779",
   "https://t.me/Army_Agniveer_Bharti_Alert/804",
   "https://t.me/Railway_Job_Notification_Quiz/831",
-  "https://t.me/SSC_Job_Alert/866"
+  "https://t.me/SSC_Job_Alert/866",
+  "https://t.me/SSC_Job_Alert/880"
  ],
  "used_q": [
   82,
@@ -1301,6 +1302,22 @@
     "gujarat",
     "high",
     "stenographer"
+   ],
+   "t": "2026-12-22"
+  },
+  {
+   "n": 2025,
+   "w": [
+    "constable",
+    "delhi",
+    "download",
+    "executive",
+    "list",
+    "number",
+    "out",
+    "pdf",
+    "police",
+    "roll"
    ],
    "t": "2026-12-22"
   }
@@ -3524,6 +3541,13 @@
    "ssc",
    "RJnxvWVU7Tg",
    "bold"
+  ],
+  [
+   "2026-12-22T13:18+05:30",
+   "breaking",
+   "ssc",
+   "F91dK6eFFZ4",
+   "ocean"
   ]
  ],
  "slots": [
@@ -3588,7 +3612,7 @@
   "2026-12-22 10:30",
   "2026-12-22 12:00"
  ],
- "n": 314,
+ "n": 315,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
