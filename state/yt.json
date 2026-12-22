@@ -88,7 +88,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/776",
   "https://t.me/Railway_Job_Notification_Quiz/779",
   "https://t.me/Army_Agniveer_Bharti_Alert/804",
-  "https://t.me/Railway_Job_Notification_Quiz/831"
+  "https://t.me/Railway_Job_Notification_Quiz/831",
+  "https://t.me/SSC_Job_Alert/866"
  ],
  "used_q": [
   82,
@@ -1289,6 +1290,18 @@
     "rrc"
    ],
    "t": "2026-12-21"
+  },
+  {
+   "n": 99,
+   "w": [
+    "court",
+    "english",
+    "grade",
+    "gujarat",
+    "high",
+    "stenographer"
+   ],
+   "t": "2026-12-22"
   }
  ],
  "log": [
@@ -3496,10 +3509,16 @@
    "army",
    "BPV7g8HT6RI",
    "neon"
+  ],
+  [
+   "2026-12-22T10:37+05:30",
+   "vacancy",
+   "ssc",
+   "6UVeNLoudfI",
+   "paper"
   ]
  ],
  "slots": [
-  "2026-12-15 13:30",
   "2026-12-15 15:30",
   "2026-12-15 17:30",
   "2026-12-15 19:00",
@@ -3558,9 +3577,10 @@
   "2026-12-21 19:00",
   "2026-12-21 20:30",
   "2026-12-22 07:30",
-  "2026-12-22 09:00"
+  "2026-12-22 09:00",
+  "2026-12-22 10:30"
  ],
- "n": 312,
+ "n": 313,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
