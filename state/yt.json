@@ -94,7 +94,8 @@
   "https://t.me/SSC_Job_Alert/872",
   "https://t.me/Army_Agniveer_Bharti_Alert/840",
   "https://t.me/Bihar_Job_Notification_Quiz/815",
-  "https://t.me/Railway_Job_Notification_Quiz/883"
+  "https://t.me/Railway_Job_Notification_Quiz/883",
+  "https://t.me/SSC_Job_Alert/932"
  ],
  "used_q": [
   82,
@@ -1380,6 +1381,22 @@
     "officer",
     "out",
     "short"
+   ],
+   "t": "2026-12-23"
+  },
+  {
+   "n": 0,
+   "w": [
+    "assistant",
+    "court",
+    "date",
+    "grade",
+    "hindi",
+    "out",
+    "rajnandgaon",
+    "schedule",
+    "skill",
+    "stenographer"
    ],
    "t": "2026-12-23"
   }
@@ -3701,10 +3718,16 @@
    "army",
    "H80EywT2c74",
    "paper"
+  ],
+  [
+   "2026-12-23T20:37+05:30",
+   "vacancy",
+   "ssc",
+   "XPWugZ2i62A",
+   "bold"
   ]
  ],
  "slots": [
-  "2026-12-17 10:30",
   "2026-12-17 12:00",
   "2026-12-17 13:30",
   "2026-12-17 15:30",
@@ -3763,9 +3786,10 @@
   "2026-12-23 13:30",
   "2026-12-23 15:30",
   "2026-12-23 17:30",
-  "2026-12-23 19:00"
+  "2026-12-23 19:00",
+  "2026-12-23 20:30"
  ],
- "n": 328,
+ "n": 329,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
