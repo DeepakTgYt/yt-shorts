@@ -1047,6 +1047,14 @@
    "s2W-MfgBAWE",
    "https://t.me/Army_Agniveer_Bharti_Alert/855",
    502
+  ],
+  [
+   "2026-12-23 08:58",
+   "set",
+   "army",
+   "3i7DgfkqFpg",
+   "set 32",
+   10
   ]
  ],
  "set_used": [
@@ -1389,12 +1397,22 @@
   626,
   624,
   330,
-  230
+  230,
+  22,
+  83,
+  92,
+  722,
+  724,
+  32,
+  38,
+  81,
+  68,
+  731
  ],
  "set_no": {
   "railway": 32,
   "ssc": 32,
-  "army": 31,
+  "army": 32,
   "bihar": 30
  },
  "playlists": {
