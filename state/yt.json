@@ -93,7 +93,8 @@
   "https://t.me/SSC_Job_Alert/880",
   "https://t.me/SSC_Job_Alert/872",
   "https://t.me/Army_Agniveer_Bharti_Alert/840",
-  "https://t.me/Bihar_Job_Notification_Quiz/815"
+  "https://t.me/Bihar_Job_Notification_Quiz/815",
+  "https://t.me/Railway_Job_Notification_Quiz/883"
  ],
  "used_q": [
   82,
@@ -1363,6 +1364,20 @@
     "sabha",
     "secretariat",
     "vidhan"
+   ],
+   "t": "2026-12-23"
+  },
+  {
+   "n": 20,
+   "w": [
+    "assistant",
+    "december",
+    "from",
+    "notification",
+    "ntpc",
+    "officer",
+    "out",
+    "short"
    ],
    "t": "2026-12-23"
   }
@@ -3663,10 +3678,16 @@
    "ssc",
    "cojHaTmKULI",
    "ocean"
+  ],
+  [
+   "2026-12-23T15:41+05:30",
+   "vacancy",
+   "railway",
+   "678mweCpyOg",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-12-16 20:30",
   "2026-12-17 07:30",
   "2026-12-17 09:00",
   "2026-12-17 10:30",
@@ -3725,9 +3746,10 @@
   "2026-12-23 09:00",
   "2026-12-23 10:30",
   "2026-12-23 12:00",
-  "2026-12-23 13:30"
+  "2026-12-23 13:30",
+  "2026-12-23 15:30"
  ],
- "n": 325,
+ "n": 326,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
