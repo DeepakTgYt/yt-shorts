@@ -95,7 +95,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/840",
   "https://t.me/Bihar_Job_Notification_Quiz/815",
   "https://t.me/Railway_Job_Notification_Quiz/883",
-  "https://t.me/SSC_Job_Alert/932"
+  "https://t.me/SSC_Job_Alert/932",
+  "https://t.me/Railway_Job_Notification_Quiz/892"
  ],
  "used_q": [
   82,
@@ -1401,6 +1402,20 @@
     "stenographer"
    ],
    "t": "2026-12-23"
+  },
+  {
+   "n": 438,
+   "w": [
+    "438",
+    "alp",
+    "gdce",
+    "other",
+    "railway",
+    "rrc",
+    "southern",
+    "technician"
+   ],
+   "t": "2026-12-24"
   }
  ],
  "log": [
@@ -3741,10 +3756,16 @@
    "bihar",
    "XwkH-SstuUM",
    "classic"
+  ],
+  [
+   "2026-12-24T10:41+05:30",
+   "vacancy",
+   "railway",
+   "t6ayQifqAHs",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-12-17 15:30",
   "2026-12-17 17:30",
   "2026-12-17 19:00",
   "2026-12-17 20:30",
@@ -3803,9 +3824,10 @@
   "2026-12-23 19:00",
   "2026-12-23 20:30",
   "2026-12-24 07:30",
-  "2026-12-24 09:00"
+  "2026-12-24 09:00",
+  "2026-12-24 10:30"
  ],
- "n": 331,
+ "n": 332,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-11-21T20:05+05:30"
