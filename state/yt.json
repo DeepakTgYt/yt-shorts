@@ -99,7 +99,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/892",
   "https://t.me/Railway_Job_Notification_Quiz/910",
   "https://t.me/Railway_Job_Notification_Quiz/912",
-  "https://t.me/Army_Agniveer_Bharti_Alert/900"
+  "https://t.me/Army_Agniveer_Bharti_Alert/900",
+  "https://t.me/Bihar_Job_Notification_Quiz/907"
  ],
  "used_q": [
   82,
@@ -1448,6 +1449,16 @@
     "ssc"
    ],
    "t": "2026-12-25"
+  },
+  {
+   "n": 11,
+   "w": [
+    "aiims",
+    "deo",
+    "mts",
+    "patna"
+   ],
+   "t": "2026-12-26"
   }
  ],
  "log": [
@@ -3935,10 +3946,16 @@
    "bihar",
    "pwrsgTHaF1M",
    "classic"
+  ],
+  [
+   "2026-12-26T15:42+05:30",
+   "vacancy",
+   "bihar",
+   "PIhiF5vaDcU",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-12-19 20:30",
   "2026-12-20 07:30",
   "2026-12-20 09:00",
   "2026-12-20 10:30",
@@ -3997,9 +4014,10 @@
   "2026-12-26 09:00",
   "2026-12-26 10:30",
   "2026-12-26 12:00",
-  "2026-12-26 13:30"
+  "2026-12-26 13:30",
+  "2026-12-26 15:30"
  ],
- "n": 346,
+ "n": 347,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-25T21:37+05:30"
