@@ -291,14 +291,23 @@ def say_exam(name):
     return " ".join(m.get(w, w) for w in name.split())
 
 
+WA = {"ssc": "https://whatsapp.com/channel/0029Vb9VUSy9cDDQpbmHcT15",
+      "railway": "https://whatsapp.com/channel/0029Vb919ogC6ZvZ8UUMau12",
+      "bihar": "https://whatsapp.com/channel/0029VbDvnTRFy724DWDi473m",
+      "army": "https://whatsapp.com/channel/0029VbEm365GzzKXqXiBYu2f"}
+TG_NAME = {"ssc": "SSC", "railway": "Railway", "bihar": "Bihar", "army": "Army/Agniveer"}
+
+
 def description(theme, lines, channel_url=None, kind="quiz"):
-    links = [f"SSC: https://t.me/{CH['ssc']}", f"Railway: https://t.me/{CH['railway']}",
-             f"Bihar: https://t.me/{CH['bihar']}", f"Army/Agniveer: https://t.me/{CH['army']}"]
-    out = lines + ["", "⚡ हर नई भर्ती का नोटिफिकेशन आते ही 5–8 मिनट में हमारे Telegram पर:", TG_HUB, ""] + links
+    order = ([theme] if theme in CH else []) + [t for t in ("ssc", "railway", "bihar", "army") if t != theme]
+    out = lines + ["", "⚡ हर नई भर्ती का नोटिफिकेशन आते ही 5–8 मिनट में, सीधे जुड़ें:"]
+    for t in order:
+        out += ["", f"🔹 {TG_NAME[t]}", f"Telegram: https://t.me/{CH[t]}", f"WhatsApp: {WA[t]}"]
     out += ["", "📸 Instagram: https://www.instagram.com/sarkari_job_notification_quiz/",
-            "📘 Facebook: https://www.facebook.com/profile.php?id=61596323014208"]
+            "📘 Facebook: https://www.facebook.com/profile.php?id=1362294816974534",
+            "🌐 सभी लिंक: https://jobnotificationquiz.pages.dev"]
     if channel_url:
-        out += ["", "▶️ रोज़ नए सवाल और भर्ती अपडेट, Subscribe करें:", channel_url + "?sub_confirmation=1"]
+        out += ["", "▶️ रोज़ नए भर्ती अपडेट, Subscribe करें:", channel_url + "?sub_confirmation=1"]
     out += ["", hashtag_line(theme, kind)]
     return "\n".join(out)
 
