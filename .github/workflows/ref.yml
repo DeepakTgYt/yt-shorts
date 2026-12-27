@@ -1,0 +1,17 @@
+name: ref
+on:
+  workflow_dispatch:
+    inputs:
+      url: {required: true}
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          pip install -q -U yt-dlp
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+          yt-dlp -f "best[height<=1280]/best" -o ref.mp4 "${{ inputs.url }}" || yt-dlp --extractor-args "youtube:player_client=web_safari,tv" -o ref.mp4 "${{ inputs.url }}"
+          mkdir fr && ffmpeg -loglevel error -i ref.mp4 -vf fps=2,scale=360:-1 fr/f%03d.jpg && ffprobe -v error -show_format ref.mp4 | grep duration
+          ffmpeg -loglevel error -i ref.mp4 -vn -ac 1 -ar 16000 fr/a.mp3 || true
+      - uses: actions/upload-artifact@v4
+        with: {name: fr, path: fr}
