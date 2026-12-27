@@ -26,8 +26,14 @@ CH = {"ssc": "SSC_Job_Alert", "railway": "Railway_Job_Notification_Quiz",
 CH_NAME = {"ssc": "SSC", "railway": "Railway", "bihar": "Bihar", "army": "Army/Agniveer"}
 ORDER = ["ssc", "railway", "bihar", "army"]
 # IST slot -> mode. 9 Shorts a day + breaking. vacancy falls back to quiz when nothing new.
-SLOTS = [("07:30", "quiz"), ("09:00", "quiz"), ("10:30", "vacancy"), ("12:00", "quiz"), ("13:30", "quiz"),
-         ("15:30", "vacancy"), ("17:30", "quiz"), ("19:00", "quiz"), ("20:30", "vacancy")]
+# Weekly review 27 Dec 2026: vacancy Shorts get nearly all views, quiz Shorts ~0 -> 3 quiz + 6 vacancy/update slots.
+SLOTS = [("07:30", "quiz"), ("09:00", "vacancy"), ("10:30", "vacancy"), ("12:00", "quiz"), ("13:30", "vacancy"),
+         ("15:30", "vacancy"), ("17:30", "vacancy"), ("19:00", "quiz"), ("20:30", "vacancy")]
+QUIZ_CAP = 4        # a vacancy slot falls back to a quiz only while today's quiz count is below this (no mass repeats)
+VAC_LOOKBACK_H = 72
+UPDATE_RE = re.compile(r"\b(Result|Admit Card|DV|Document Verification|Skill Test|Exam Date|Exam City|Answer Key|"
+                       r"Eligibility List|Trial Date|Schedule|Interview|Merit List|Cut ?Off|Score ?Card|Call Letter|"
+                       r"PET|PST|PMT|Block Date)\b", re.I)
 # Long job-detail videos are NOT on a clock: made and uploaded as soon as a big recruitment appears.
 LONG_MIN = 500      # "bada bharti": at least this many posts
 LONG_CAP = 4        # safety cap per day (Actions minutes)
@@ -89,7 +95,7 @@ def slug_tag(x):
     return "#" + t if 3 <= len(t) <= 30 and not t.isdigit() else ""
 
 
-VAC_EXTRA = ["#Vacancy2026", "#NewVacancy", "#SarkariJob", "#JobAlert", "#Bharti2026"]
+VAC_EXTRA = [f"#Vacancy{datetime.now().year}", "#NewVacancy", "#SarkariJob", "#JobAlert", f"#Bharti{datetime.now().year}"]
 
 
 def hashtag_line(theme, kind, extra=()):
@@ -178,9 +184,18 @@ def scrape(theme):
             continue
         t = html.unescape(re.sub(r"<br\s*/?>", "\n", m.group(1)))
         t = re.sub(r"<[^>]+>", "", t)
-        if "NEW VACANCY" not in t and "नई भर्ती" not in t:
+        head = t.strip().split("\n")[0][:60]  # the post's own header line only (promo posts mention these words too)
+        if "NEW VACANCY" in head or "नई भर्ती" in t[:40]:
+            kind = "vacancy"
+        elif "RESULT" in head:
+            kind = "result"
+        elif "ADMIT CARD" in head:
+            kind = "admit"
+        elif "IMPORTANT NOTICE" in head:
+            kind = "notice"
+        else:
             continue
-        items.append({"text": t, "key": link.group(1) if link else t[:60], "date": dt.group(1) if dt else ""})
+        items.append({"text": t, "key": link.group(1) if link else t[:60], "date": dt.group(1) if dt else "", "kind": kind})
     return items
 
 
@@ -222,9 +237,24 @@ def clean_title(x):
 
 
 def short_title(title):
-    x = re.sub(r"\s*[–-]?\s*\b(Apply Online|Online Form|Download)\b.*$", "", clean_title(title), flags=re.I)
+    x = re.sub(r"\s*[–-]?\s*\b(Apply Online|Apply Offline|Online Form|Offline Form|Download|Walk-?in)\b.*$", "", clean_title(title), flags=re.I)
     x = re.sub(r"\b(Notification Out|Reopened)\b", "", x, flags=re.I)
     return re.sub(r"\s{2,}", " ", x).strip(" -–")[:90]
+
+
+def cut_words(x, n):
+    """Cut at a word boundary (never mid-word, never a dangling dash)."""
+    x = x.strip()
+    if len(x) <= n:
+        return x
+    c = x[:n + 1].rsplit(" ", 1)[0]
+    return re.sub(r"\s*(?:[-–|/&,(]|for|of|and|the|to|in)\s*$", "", c, flags=re.I).strip()
+
+
+UPD_WORD = {"result": ("रिजल्ट जारी", "रिजल्ट जारी हो गया!", "रिजल्ट जारी हो गया है!"),
+            "admit": ("एडमिट कार्ड जारी", "एडमिट कार्ड जारी!", "एडमिट कार्ड जारी हो गया है!"),
+            "notice": ("ज़रूरी सूचना", "भर्ती की ज़रूरी सूचना!", "भर्ती से जुड़ी ज़रूरी सूचना आई है!"),
+            "update": ("भर्ती अपडेट", "भर्ती का ज़रूरी अपडेट!", "भर्ती से जुड़ा ज़रूरी अपडेट आया है!")}
 
 
 def post_count(t, title):
@@ -478,7 +508,9 @@ def do_quiz(s):
 
 
 def do_vacancy(s, min_posts=0):
+    """Real new vacancies first (most posts first), then result/admit-card/notice updates. Last VAC_LOOKBACK_H hours."""
     start = s["n"] % 4
+    cands = []
     for k in range(4):
         theme = ORDER[(start + k) % 4]
         try:
@@ -486,52 +518,76 @@ def do_vacancy(s, min_posts=0):
         except Exception as e:
             print("scrape fail", theme, e); continue
         fresh = [it for it in reversed(items) if it["key"] not in s["posted"]]
-        if not min_posts:  # only recent posts (last 36 h) for the normal slot
-            cut = (datetime.now(timezone.utc) - timedelta(hours=36)).isoformat()
+        if min_posts:
+            fresh = [it for it in fresh if it.get("kind", "vacancy") == "vacancy"]
+        else:  # only recent posts for the normal slot
+            cut = (datetime.now(timezone.utc) - timedelta(hours=VAC_LOOKBACK_H)).isoformat()
             fresh = [it for it in fresh if not it["date"] or it["date"] >= cut[:19]]
-        fresh.sort(key=lambda it: post_count(it["text"], vac_title(it["text"])), reverse=True)
         for it in fresh:
             title = vac_title(it["text"]); n = post_count(it["text"], title)
-            if min_posts and n < min_posts:
-                continue
-            fp = fingerprint(title, n)
-            if is_dupe(s, fp):
-                s["posted"].append(it["key"]); continue
-            st = short_title(title)
-            facts = vac_facts(it["text"])
+            kind = it.get("kind", "vacancy")
+            if kind == "vacancy" and UPDATE_RE.search(title):
+                kind = "update"  # e.g. "DV Block Date Out" posted under NEW VACANCY: never call it a new bharti
+            cands.append((0 if kind == "vacancy" else 1, -n, k, theme, it, title, n, kind))
+    cands.sort(key=lambda c: c[:3])
+    for _, _, _, theme, it, title, n, kind in cands:
+        if min_posts and (kind != "vacancy" or n < min_posts):
+            continue
+        fp = fingerprint(title + " " + kind, n if kind == "vacancy" else 0)
+        if is_dupe(s, fp):
+            s["posted"].append(it["key"]); continue
+        st = short_title(title)
+        facts = vac_facts(it["text"])
+        cta = CTA[s["n"] % len(CTA)]
+        org = field(it["text"], "🏛") or ""
+        if kind == "vacancy":
             dl = days_left(it["text"])
             big = n >= 1000
             tip = (f"सिर्फ {dl} दिन बाकी, आखिरी दिन का इंतज़ार मत करो!" if dl and dl <= 20 else
                    "फॉर्म भरने से पहले योग्यता और आयु सीमा नोटिफिकेशन से ज़रूर मिलाएँ।")
-            cta = CTA[s["n"] % len(CTA)]
-            org = field(it["text"], "🏛") or ""
-            d = {"channel": theme, "badge": "🚨 बड़ी भर्ती".replace("🚨 ", "") if big else "नई भर्ती 2026",
-                 "hook": f"{num_hi(n)} पदों पर भर्ती!" if n else "नई सरकारी भर्ती आ गई!",
-                 "hook_say": (f"{num_hi(n)} पदों पर नई भर्ती!" if n else "नई सरकारी भर्ती आ गई!"),
-                 "post": st, "org": org, "vacancies": num_hi(n) if n else "", "facts": facts, "tip": tip,
-                 "cta_cap": cta[0], "cta_say": "पूरी डिटेल और आवेदन लिंक, " + cta[1]}
-            if not d["vacancies"]:
-                d.pop("vacancies")
-            info = render("vacancy", d, s)
-            ttl = (f"{st[:52]} | {num_hi(n)} पदों पर {'बड़ी' if big else 'नई'} भर्ती #shorts" if n else f"{st[:60]} | नई सरकारी भर्ती #shorts")
-            desc = description(theme, [("🚨 बड़ी भर्ती: " if big else "📢 नई भर्ती: ") + title, ""] +
-                               [f"✅ {a}: {b}" for a, b in facts] +
-                               ["", "आवेदन से पहले ऑफिशियल नोटिफिकेशन ज़रूर पढ़ें।",
-                                f"पूरी डिटेल, PDF और आवेदन लिंक: https://t.me/{CH[theme]}"], channel_url(s), kind="vacancy",
-                               extra_tags=[slug_tag(org), slug_tag(st)])
-            yr = now().year
-            kw = [x for x in (org, st) if x and len(x) <= 60]
-            vtags = []
-            for x in kw:
+            badge_t = "बड़ी भर्ती" if big else f"नई भर्ती {now().year}"
+            hook = f"{num_hi(n)} पदों पर भर्ती!" if n else "नई सरकारी भर्ती आ गई!"
+            hook_say = f"{num_hi(n)} पदों पर नई भर्ती!" if n else "नई सरकारी भर्ती आ गई!"
+            if n >= 100:
+                ttl = f"{num_hi(n)} पदों पर {'बड़ी' if big else 'नई'} भर्ती | {cut_words(st, 60)}"
+            else:
+                ttl = f"{cut_words(st, 62)} | नई सरकारी भर्ती"
+            head_line = ("🚨 बड़ी भर्ती: " if big else "📢 नई भर्ती: ") + title
+        else:
+            badge_t, hook, hook_say = UPD_WORD[kind]
+            ttl_word, badge_t = badge_t, f"{CH_NAME[theme]} अपडेट"
+            n = 0
+            tip = "पूरी जानकारी के लिए ऑफिशियल नोटिस ज़रूर पढ़ें।"
+            ttl = f"{cut_words(st, 64)} | {ttl_word}"
+            head_line = f"📢 {ttl_word}: " + title
+        ttl = ttl + " #shorts"
+        d = {"channel": theme, "badge": badge_t, "hook": hook, "hook_say": hook_say,
+             "post": st, "org": org, "vacancies": num_hi(n) if n else "", "facts": facts, "tip": tip,
+             "cta_cap": cta[0], "cta_say": "पूरी डिटेल और लिंक, " + cta[1]}
+        if not d["vacancies"]:
+            d.pop("vacancies")
+        info = render("vacancy", d, s)
+        desc = description(theme, [head_line, ""] + [f"✅ {a}: {b}" for a, b in facts] +
+                           ["", "आवेदन/डाउनलोड से पहले ऑफिशियल नोटिफिकेशन ज़रूर पढ़ें।",
+                            f"पूरी डिटेल, PDF और लिंक: https://t.me/{CH[theme]}"], channel_url(s), kind="vacancy",
+                           extra_tags=[slug_tag(org), slug_tag(st)])
+        yr = now().year
+        kw = [x for x in (org, st) if x and len(x) <= 60]
+        vtags = []
+        for x in kw:
+            if kind == "vacancy":
                 vtags += [x, f"{x} recruitment {yr}", f"{x} vacancy {yr}", f"{x} bharti {yr}", f"{x} notification"]
-            if n:
-                vtags += [f"{n} posts vacancy", f"{n} पदों पर भर्ती"]
-            vtags += ["new vacancy", "नई भर्ती", "latest vacancy", f"sarkari naukri {yr}", f"govt job {yr}",
-                      "job alert", f"सरकारी नौकरी {yr}"]
-            vid = upload(info["out"], info["thumb"], ttl, desc, tags_for(theme, vtags))
-            s["posted"].append(it["key"]); s["fps"].append(fp)
-            return ["breaking" if min_posts else "vacancy", theme, vid, info["layout"]]
-    print("no new vacancy" + (" (1000+)" if min_posts else ""))
+            else:
+                vtags += [x, f"{x} {kind} {yr}", f"{x} update"]
+        if n:
+            vtags += [f"{n} posts vacancy", f"{n} पदों पर भर्ती"]
+        vtags += (["new vacancy", "नई भर्ती", "latest vacancy"] if kind == "vacancy" else
+                  ["result", "admit card", "रिजल्ट", "एडमिट कार्ड"]) + \
+                 [f"sarkari naukri {yr}", f"govt job {yr}", "job alert", f"सरकारी नौकरी {yr}"]
+        vid = upload(info["out"], info["thumb"], ttl, desc, tags_for(theme, vtags))
+        s["posted"].append(it["key"]); s["fps"].append(fp)
+        return ["breaking" if min_posts else ("vacancy" if kind == "vacancy" else "update"), theme, vid, info["layout"]]
+    print("no new vacancy/update" + (" (1000+)" if min_posts else ""))
     return None
 
 
@@ -820,7 +876,7 @@ def gate(mode):
         for th in ORDER:
             try:
                 for it in scrape(th):
-                    if it["key"] not in s["posted"] and post_count(it["text"], vac_title(it["text"])) >= 1000:
+                    if it["key"] not in s["posted"] and it.get("kind") == "vacancy" and post_count(it["text"], vac_title(it["text"])) >= 1000:
                         return True
             except Exception as e:
                 print("gate scrape fail", th, e)
@@ -836,7 +892,7 @@ def show_stats():
     print("CHANNEL", _j.dumps(ch["statistics"]))
     up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     ids, tok = [], ""
-    for _ in range(4):
+    for _ in range(6):
         r = g(f"playlistItems?part=contentDetails&maxResults=50&playlistId={up}" + (f"&pageToken={tok}" if tok else ""))
         ids += [i["contentDetails"]["videoId"] for i in r["items"]]
         tok = r.get("nextPageToken")
@@ -844,7 +900,7 @@ def show_stats():
     for k in range(0, len(ids), 50):
         for v in g("videos?part=statistics,snippet,contentDetails,status&id=" + ",".join(ids[k:k+50]))["items"]:
             st = v["statistics"]
-            print("VID", v["snippet"]["publishedAt"][:10], v["contentDetails"]["duration"], st.get("viewCount"), st.get("likeCount"), v["status"].get("privacyStatus"), v["snippet"]["title"][:70])
+            print("VID", v["snippet"]["publishedAt"][:16], v["id"], v["contentDetails"]["duration"], st.get("viewCount"), st.get("likeCount"), v["status"].get("privacyStatus"), v["snippet"]["title"][:70])
 
 
 def set_bio():
@@ -907,7 +963,10 @@ def main():
         if mode in ("vacancy", "breaking"):
             res = do_vacancy(s, 1000 if mode == "breaking" else 0)
             if res is None and mode == "vacancy":
-                res = do_quiz(s)
+                if today_count(s, "quiz") < QUIZ_CAP:
+                    res = do_quiz(s)
+                else:
+                    print("no vacancy and quiz cap reached: slot skipped (fewer, better uploads)")
         elif mode == "quiz":
             res = do_quiz(s)
         elif mode == "welcome":
