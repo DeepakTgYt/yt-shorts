@@ -765,6 +765,8 @@ def do_welcome(s):
 def gate(mode):
     """Cheap stdlib-only check before installing anything: is there work for this run?"""
     s = load()
+    if mode == "long" or mode == "ca" or mode.startswith("set"):
+        print("long-form disabled by owner (shorts only)"); return False
     if os.environ.get("FORCE") == "1":
         return True
     if upload_blocked(s):
@@ -792,6 +794,25 @@ def gate(mode):
     return True
 
 
+def show_stats():
+    import json as _j
+    h = {"Authorization": "Bearer " + access_token()}
+    g = lambda u: _j.load(urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/youtube/v3/" + u, headers=h), timeout=30))
+    ch = g("channels?part=statistics,contentDetails&mine=true")["items"][0]
+    print("CHANNEL", _j.dumps(ch["statistics"]))
+    up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, tok = [], ""
+    for _ in range(4):
+        r = g(f"playlistItems?part=contentDetails&maxResults=50&playlistId={up}" + (f"&pageToken={tok}" if tok else ""))
+        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        tok = r.get("nextPageToken")
+        if not tok: break
+    for k in range(0, len(ids), 50):
+        for v in g("videos?part=statistics,snippet,contentDetails,status&id=" + ",".join(ids[k:k+50]))["items"]:
+            st = v["statistics"]
+            print("VID", v["snippet"]["publishedAt"][:10], v["contentDetails"]["duration"], st.get("viewCount"), st.get("likeCount"), v["status"].get("privacyStatus"), v["snippet"]["title"][:70])
+
+
 def set_bio():
     import json as _j
     tok = access_token()
@@ -808,6 +829,13 @@ def set_bio():
 
 def main():
     mode = next((a for a in sys.argv[1:] if not a.startswith("--")), "auto")
+    if mode == "stats":
+        if "--gate" in sys.argv:
+            print("go = True")
+            if os.environ.get("GITHUB_OUTPUT"):
+                open(os.environ["GITHUB_OUTPUT"], "a").write("go=1\n")
+            return
+        show_stats(); return
     if mode == "bio":
         if "--gate" in sys.argv:
             print("go = True")
