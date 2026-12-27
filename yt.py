@@ -83,16 +83,31 @@ def tags_for(theme, extra=()):
     return out
 
 
-def hashtag_line(theme, kind):
-    """3 most relevant first (YouTube shows them above the title), max 7 total."""
+def slug_tag(x):
+    w = re.findall(r"[A-Za-z0-9]+", x or "")
+    t = "".join(a if a.isupper() else a.capitalize() for a in w[:4])
+    return "#" + t if 3 <= len(t) <= 30 and not t.isdigit() else ""
+
+
+VAC_EXTRA = ["#Vacancy2026", "#NewVacancy", "#SarkariJob", "#JobAlert", "#Bharti2026"]
+
+
+def hashtag_line(theme, kind, extra=()):
+    """Most relevant first (YouTube shows first 3 above the title); max 12 total."""
     first = {"quiz": "#GKQuiz", "vacancy": "#SarkariNaukri", "breaking": "#SarkariNaukri"}.get(kind, "#SarkariNaukri")
-    tags = ([] if kind == "long" else ["#Shorts"]) + [HASHTAGS.get(theme, ["#SarkariNaukri"])[0], first] + HASHTAGS.get(theme, [])[1:] + \
-        ["#GovtJobs", "#GKinHindi"]
+    if kind in ("vacancy", "breaking"):
+        th = {"ssc": "#SSCJobs", "railway": "#RailwayJobs", "bihar": "#BiharJobs", "army": "#ArmyJobs"}.get(theme, "#GovtJobs")
+        tags = ["#Shorts"] + [t for t in extra if t] + [first, th] + VAC_EXTRA + ["#GovtJobs"]
+        cap = 12
+    else:
+        tags = ([] if kind == "long" else ["#Shorts"]) + [HASHTAGS.get(theme, ["#SarkariNaukri"])[0], first] + HASHTAGS.get(theme, [])[1:] + \
+            ["#GovtJobs", "#GKinHindi"]
+        cap = 7
     out = []
     for t in tags:
         if t not in out:
             out.append(t)
-    return " ".join(out[:7])
+    return " ".join(out[:cap])
 
 
 QUIZ_HOOKS = [  # (on-screen, spoken) - truthful, no invented numbers
@@ -298,7 +313,7 @@ WA = {"ssc": "https://whatsapp.com/channel/0029Vb9VUSy9cDDQpbmHcT15",
 TG_NAME = {"ssc": "SSC", "railway": "Railway", "bihar": "Bihar", "army": "Army/Agniveer"}
 
 
-def description(theme, lines, channel_url=None, kind="quiz"):
+def description(theme, lines, channel_url=None, kind="quiz", extra_tags=()):
     order = ([theme] if theme in CH else []) + [t for t in ("ssc", "railway", "bihar", "army") if t != theme]
     out = lines + ["", "⚡ हर नई भर्ती का नोटिफिकेशन आते ही 5–8 मिनट में, सीधे जुड़ें:"]
     for t in order:
@@ -308,7 +323,7 @@ def description(theme, lines, channel_url=None, kind="quiz"):
             "🌐 सभी लिंक: https://jobnotificationquiz.pages.dev"]
     if channel_url:
         out += ["", "▶️ रोज़ नए भर्ती अपडेट, Subscribe करें:", channel_url + "?sub_confirmation=1"]
-    out += ["", hashtag_line(theme, kind)]
+    out += ["", hashtag_line(theme, kind, extra_tags)]
     return "\n".join(out)
 
 
@@ -502,8 +517,18 @@ def do_vacancy(s, min_posts=0):
             desc = description(theme, [("🚨 बड़ी भर्ती: " if big else "📢 नई भर्ती: ") + title, ""] +
                                [f"✅ {a}: {b}" for a, b in facts] +
                                ["", "आवेदन से पहले ऑफिशियल नोटिफिकेशन ज़रूर पढ़ें।",
-                                f"पूरी डिटेल, PDF और आवेदन लिंक: https://t.me/{CH[theme]}"], channel_url(s), kind="vacancy")
-            vid = upload(info["out"], info["thumb"], ttl, desc, tags_for(theme, ["new vacancy", "नई भर्ती", "latest vacancy"]))
+                                f"पूरी डिटेल, PDF और आवेदन लिंक: https://t.me/{CH[theme]}"], channel_url(s), kind="vacancy",
+                               extra_tags=[slug_tag(org), slug_tag(st)])
+            yr = now().year
+            kw = [x for x in (org, st) if x and len(x) <= 60]
+            vtags = []
+            for x in kw:
+                vtags += [x, f"{x} recruitment {yr}", f"{x} vacancy {yr}", f"{x} bharti {yr}", f"{x} notification"]
+            if n:
+                vtags += [f"{n} posts vacancy", f"{n} पदों पर भर्ती"]
+            vtags += ["new vacancy", "नई भर्ती", "latest vacancy", f"sarkari naukri {yr}", f"govt job {yr}",
+                      "job alert", f"सरकारी नौकरी {yr}"]
+            vid = upload(info["out"], info["thumb"], ttl, desc, tags_for(theme, vtags))
             s["posted"].append(it["key"]); s["fps"].append(fp)
             return ["breaking" if min_posts else "vacancy", theme, vid, info["layout"]]
     print("no new vacancy" + (" (1000+)" if min_posts else ""))
