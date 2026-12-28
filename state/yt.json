@@ -103,7 +103,8 @@
   "https://t.me/Bihar_Job_Notification_Quiz/907",
   "https://t.me/SSC_Job_Alert/1035",
   "https://t.me/SSC_Job_Alert/1036",
-  "https://t.me/Railway_Job_Notification_Quiz/1011"
+  "https://t.me/Railway_Job_Notification_Quiz/1011",
+  "https://t.me/Railway_Job_Notification_Quiz/1009"
  ],
  "used_q": [
   82,
@@ -1494,6 +1495,21 @@
    "w": [
     "associate",
     "ntpc",
+    "vacancy"
+   ],
+   "t": "2026-12-28"
+  },
+  {
+   "n": 0,
+   "w": [
+    "600",
+    "application",
+    "check",
+    "dates",
+    "group",
+    "level",
+    "rrb",
+    "vacancies",
     "vacancy"
    ],
    "t": "2026-12-28"
@@ -4117,10 +4133,16 @@
    "railway",
    "jneiOEahNjo",
    "paper"
+  ],
+  [
+   "2026-12-28T17:40+05:30",
+   "vacancy",
+   "railway",
+   "EzzBwv9GGXY",
+   "bold"
   ]
  ],
  "slots": [
-  "2026-12-22 07:30",
   "2026-12-22 09:00",
   "2026-12-22 10:30",
   "2026-12-22 12:00",
@@ -4179,9 +4201,10 @@
   "2026-12-28 10:30",
   "2026-12-28 12:00",
   "2026-12-28 13:30",
-  "2026-12-28 15:30"
+  "2026-12-28 15:30",
+  "2026-12-28 17:30"
  ],
- "n": 363,
+ "n": 364,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
