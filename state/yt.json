@@ -104,7 +104,8 @@
   "https://t.me/SSC_Job_Alert/1035",
   "https://t.me/SSC_Job_Alert/1036",
   "https://t.me/Railway_Job_Notification_Quiz/1011",
-  "https://t.me/Railway_Job_Notification_Quiz/1009"
+  "https://t.me/Railway_Job_Notification_Quiz/1009",
+  "https://t.me/Railway_Job_Notification_Quiz/1030"
  ],
  "used_q": [
   82,
@@ -1510,6 +1511,17 @@
     "level",
     "rrb",
     "vacancies",
+    "vacancy"
+   ],
+   "t": "2026-12-28"
+  },
+  {
+   "n": 35600,
+   "w": [
+    "cen",
+    "group",
+    "railway",
+    "rrb",
     "vacancy"
    ],
    "t": "2026-12-28"
@@ -4140,6 +4152,13 @@
    "railway",
    "EzzBwv9GGXY",
    "bold"
+  ],
+  [
+   "2026-12-28T18:51+05:30",
+   "breaking",
+   "railway",
+   "qh-lrMNdh60",
+   "ocean"
   ]
  ],
  "slots": [
@@ -4204,7 +4223,7 @@
   "2026-12-28 15:30",
   "2026-12-28 17:30"
  ],
- "n": 364,
+ "n": 365,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
