@@ -112,7 +112,8 @@
   "https://t.me/SSC_Job_Alert/1064",
   "https://t.me/Railway_Job_Notification_Quiz/1046",
   "https://t.me/Army_Agniveer_Bharti_Alert/1001",
-  "https://t.me/SSC_Job_Alert/1066"
+  "https://t.me/SSC_Job_Alert/1066",
+  "https://t.me/Army_Agniveer_Bharti_Alert/1015"
  ],
  "used_q": [
   82,
@@ -1611,6 +1612,20 @@
     "iica",
     "mts",
     "project",
+    "vacancy"
+   ],
+   "t": "2026-12-29"
+  },
+  {
+   "n": 354,
+   "w": [
+    "354",
+    "assam",
+    "opened",
+    "rally",
+    "rifles",
+    "technical",
+    "tradesman",
     "vacancy"
    ],
    "t": "2026-12-29"
@@ -4311,10 +4326,16 @@
    "ssc",
    "xdvT58QZDNw",
    "bold"
+  ],
+  [
+   "2026-12-29T17:42+05:30",
+   "vacancy",
+   "army",
+   "ub9m-O8O4oc",
+   "ocean"
   ]
  ],
  "slots": [
-  "2026-12-22 20:30",
   "2026-12-23 07:30",
   "2026-12-23 09:00",
   "2026-12-23 10:30",
@@ -4373,9 +4394,10 @@
   "2026-12-29 10:30",
   "2026-12-29 12:00",
   "2026-12-29 13:30",
-  "2026-12-29 15:30"
+  "2026-12-29 15:30",
+  "2026-12-29 17:30"
  ],
- "n": 374,
+ "n": 375,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
