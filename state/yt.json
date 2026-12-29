@@ -111,7 +111,8 @@
   "https://t.me/SSC_Job_Alert/1061",
   "https://t.me/SSC_Job_Alert/1064",
   "https://t.me/Railway_Job_Notification_Quiz/1046",
-  "https://t.me/Army_Agniveer_Bharti_Alert/1001"
+  "https://t.me/Army_Agniveer_Bharti_Alert/1001",
+  "https://t.me/SSC_Job_Alert/1066"
  ],
  "used_q": [
   82,
@@ -1600,6 +1601,17 @@
     "ministerial",
     "result",
     "steno"
+   ],
+   "t": "2026-12-29"
+  },
+  {
+   "n": 3,
+   "w": [
+    "associate",
+    "iica",
+    "mts",
+    "project",
+    "vacancy"
    ],
    "t": "2026-12-29"
   }
@@ -4292,10 +4304,16 @@
    "army",
    "di2gWwqiuhc",
    "paper"
+  ],
+  [
+   "2026-12-29T15:40+05:30",
+   "vacancy",
+   "ssc",
+   "xdvT58QZDNw",
+   "bold"
   ]
  ],
  "slots": [
-  "2026-12-22 19:00",
   "2026-12-22 20:30",
   "2026-12-23 07:30",
   "2026-12-23 09:00",
@@ -4354,9 +4372,10 @@
   "2026-12-29 09:00",
   "2026-12-29 10:30",
   "2026-12-29 12:00",
-  "2026-12-29 13:30"
+  "2026-12-29 13:30",
+  "2026-12-29 15:30"
  ],
- "n": 373,
+ "n": 374,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
