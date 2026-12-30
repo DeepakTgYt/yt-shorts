@@ -117,7 +117,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/1066",
   "https://t.me/Railway_Job_Notification_Quiz/1065",
   "https://t.me/Army_Agniveer_Bharti_Alert/1029",
-  "https://t.me/Railway_Job_Notification_Quiz/1077"
+  "https://t.me/Railway_Job_Notification_Quiz/1077",
+  "https://t.me/Railway_Job_Notification_Quiz/1076"
  ],
  "used_q": [
   82,
@@ -1682,6 +1683,17 @@
     "apprentice",
     "rrc",
     "ser",
+    "vacancy"
+   ],
+   "t": "2026-12-30"
+  },
+  {
+   "n": 0,
+   "w": [
+    "railway",
+    "resident",
+    "senior",
+    "southern",
     "vacancy"
    ],
    "t": "2026-12-30"
@@ -4438,10 +4450,16 @@
    "bihar",
    "RcryC77H5BI",
    "neon"
+  ],
+  [
+   "2026-12-30T13:38+05:30",
+   "vacancy",
+   "railway",
+   "2ie0vC37P_g",
+   "paper"
   ]
  ],
  "slots": [
-  "2026-12-23 17:30",
   "2026-12-23 19:00",
   "2026-12-23 20:30",
   "2026-12-24 07:30",
@@ -4500,9 +4518,10 @@
   "2026-12-30 07:30",
   "2026-12-30 09:00",
   "2026-12-30 10:30",
-  "2026-12-30 12:00"
+  "2026-12-30 12:00",
+  "2026-12-30 13:30"
  ],
- "n": 382,
+ "n": 383,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
