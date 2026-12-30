@@ -115,7 +115,8 @@
   "https://t.me/SSC_Job_Alert/1066",
   "https://t.me/Army_Agniveer_Bharti_Alert/1015",
   "https://t.me/Railway_Job_Notification_Quiz/1066",
-  "https://t.me/Railway_Job_Notification_Quiz/1065"
+  "https://t.me/Railway_Job_Notification_Quiz/1065",
+  "https://t.me/Army_Agniveer_Bharti_Alert/1029"
  ],
  "used_q": [
   82,
@@ -1658,6 +1659,17 @@
     "railway",
     "result",
     "rrb"
+   ],
+   "t": "2026-12-30"
+  },
+  {
+   "n": 0,
+   "w": [
+    "cds",
+    "final",
+    "ota",
+    "result",
+    "upsc"
    ],
    "t": "2026-12-30"
   }
@@ -4392,10 +4404,16 @@
    "railway",
    "BNacOt3XgeQ",
    "bold"
+  ],
+  [
+   "2026-12-30T10:36+05:30",
+   "update",
+   "army",
+   "giXZ6iB-mI0",
+   "ocean"
   ]
  ],
  "slots": [
-  "2026-12-23 13:30",
   "2026-12-23 15:30",
   "2026-12-23 17:30",
   "2026-12-23 19:00",
@@ -4454,9 +4472,10 @@
   "2026-12-29 19:00",
   "2026-12-29 20:30",
   "2026-12-30 07:30",
-  "2026-12-30 09:00"
+  "2026-12-30 09:00",
+  "2026-12-30 10:30"
  ],
- "n": 379,
+ "n": 380,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
