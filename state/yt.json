@@ -127,7 +127,10 @@
   "https://t.me/Railway_Job_Notification_Quiz/1105",
   "https://t.me/SSC_Job_Alert/1123",
   "https://t.me/Bihar_Job_Notification_Quiz/1025",
-  "https://t.me/Railway_Job_Notification_Quiz/1113"
+  "https://t.me/Railway_Job_Notification_Quiz/1113",
+  "https://t.me/Army_Agniveer_Bharti_Alert/1062",
+  "https://t.me/SSC_Job_Alert/1136",
+  "https://t.me/Railway_Job_Notification_Quiz/1126"
  ],
  "used_q": [
   82,
@@ -1827,16 +1830,25 @@
     "pdf"
    ],
    "t": "2026-12-31"
+  },
+  {
+   "n": 0,
+   "w": [
+    "3548",
+    "admit",
+    "card",
+    "cbt",
+    "date",
+    "exam",
+    "graduate",
+    "level",
+    "ntpc",
+    "railway"
+   ],
+   "t": "2026-12-31"
   }
  ],
  "log": [
-  [
-   "2026-11-18T10:32+05:30",
-   "vacancy",
-   "bihar",
-   "_Re911OWhkA",
-   "neon"
-  ],
   [
    "2026-11-18T12:02+05:30",
    "quiz",
@@ -4629,10 +4641,16 @@
    "bihar",
    "a9aqAHEze0Q",
    "ocean"
+  ],
+  [
+   "2026-12-31T20:36+05:30",
+   "update",
+   "railway",
+   "e7xypjlYqq0",
+   "classic"
   ]
  ],
  "slots": [
-  "2026-12-25 09:00",
   "2026-12-25 10:30",
   "2026-12-25 12:00",
   "2026-12-25 13:30",
@@ -4691,9 +4709,10 @@
   "2026-12-31 13:30",
   "2026-12-31 15:30",
   "2026-12-31 17:30",
-  "2026-12-31 19:00"
+  "2026-12-31 19:00",
+  "2026-12-31 20:30"
  ],
- "n": 395,
+ "n": 396,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
