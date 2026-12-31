@@ -125,7 +125,8 @@
   "https://t.me/SSC_Job_Alert/1116",
   "https://t.me/SSC_Job_Alert/1120",
   "https://t.me/Railway_Job_Notification_Quiz/1105",
-  "https://t.me/SSC_Job_Alert/1123"
+  "https://t.me/SSC_Job_Alert/1123",
+  "https://t.me/Bihar_Job_Notification_Quiz/1025"
  ],
  "used_q": [
   82,
@@ -1794,16 +1795,23 @@
     "schedule"
    ],
    "t": "2026-12-31"
+  },
+  {
+   "n": 2,
+   "w": [
+    "air",
+    "casual",
+    "news",
+    "offline",
+    "patna",
+    "reader",
+    "translator",
+    "vacancy"
+   ],
+   "t": "2026-12-31"
   }
  ],
  "log": [
-  [
-   "2026-11-18T08:00+05:30",
-   "quiz",
-   "army",
-   "lOc1FY0eyYU",
-   "bold"
-  ],
   [
    "2026-11-18T08:22+05:30",
    "quiz",
@@ -4596,10 +4604,16 @@
    "ssc",
    "ReD78wVjQHA",
    "neon"
+  ],
+  [
+   "2026-12-31T15:43+05:30",
+   "vacancy",
+   "bihar",
+   "fMDTxAUyygQ",
+   "paper"
   ]
  ],
  "slots": [
-  "2026-12-24 19:00",
   "2026-12-24 20:30",
   "2026-12-25 07:30",
   "2026-12-25 09:00",
@@ -4658,9 +4672,10 @@
   "2026-12-31 09:00",
   "2026-12-31 10:30",
   "2026-12-31 12:00",
-  "2026-12-31 13:30"
+  "2026-12-31 13:30",
+  "2026-12-31 15:30"
  ],
- "n": 392,
+ "n": 393,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
