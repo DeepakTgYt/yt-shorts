@@ -123,7 +123,8 @@
   "https://t.me/SSC_Job_Alert/1082",
   "https://t.me/SSC_Job_Alert/1101",
   "https://t.me/SSC_Job_Alert/1116",
-  "https://t.me/SSC_Job_Alert/1120"
+  "https://t.me/SSC_Job_Alert/1120",
+  "https://t.me/Railway_Job_Notification_Quiz/1105"
  ],
  "used_q": [
   82,
@@ -1759,16 +1760,25 @@
     "vacancy"
    ],
    "t": "2026-12-31"
+  },
+  {
+   "n": 0,
+   "w": [
+    "card",
+    "cbt",
+    "download",
+    "gov",
+    "grade",
+    "iii",
+    "indianrailways",
+    "link",
+    "out",
+    "result"
+   ],
+   "t": "2026-12-31"
   }
  ],
  "log": [
-  [
-   "2026-11-17T19:26+05:30",
-   "welcome",
-   "ssc",
-   "DdmnU_TUmGg",
-   "classic"
-  ],
   [
    "2026-11-17T20:45+05:30",
    "breaking",
@@ -4561,10 +4571,16 @@
    "ssc",
    "JNnemBFlcaE",
    "bold"
+  ],
+  [
+   "2026-12-31T10:36+05:30",
+   "update",
+   "railway",
+   "TjlJNtRsbNQ",
+   "ocean"
   ]
  ],
  "slots": [
-  "2026-12-24 13:30",
   "2026-12-24 15:30",
   "2026-12-24 17:30",
   "2026-12-24 19:00",
@@ -4623,9 +4639,10 @@
   "2026-12-30 19:00",
   "2026-12-30 20:30",
   "2026-12-31 07:30",
-  "2026-12-31 09:00"
+  "2026-12-31 09:00",
+  "2026-12-31 10:30"
  ],
- "n": 389,
+ "n": 390,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
