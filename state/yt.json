@@ -133,7 +133,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/1126",
   "https://t.me/SSC_Job_Alert/1139",
   "https://t.me/SSC_Job_Alert/1138",
-  "https://t.me/Army_Agniveer_Bharti_Alert/1078"
+  "https://t.me/Army_Agniveer_Bharti_Alert/1078",
+  "https://t.me/Army_Agniveer_Bharti_Alert/1081"
  ],
  "used_q": [
   82,
@@ -1895,16 +1896,20 @@
     "vacancy"
    ],
    "t": "2027-01-01"
+  },
+  {
+   "n": 0,
+   "w": [
+    "2024",
+    "cisf",
+    "constable",
+    "driver",
+    "result"
+   ],
+   "t": "2027-01-01"
   }
  ],
  "log": [
-  [
-   "2026-11-19T07:39+05:30",
-   "quiz",
-   "bihar",
-   "BhSgYvDItDk",
-   "classic"
-  ],
   [
    "2026-11-19T09:09+05:30",
    "quiz",
@@ -4697,10 +4702,16 @@
    "army",
    "oN5JXkddoT0",
    "classic"
+  ],
+  [
+   "2027-01-01T15:39+05:30",
+   "update",
+   "army",
+   "wrMzcH9mYaQ",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-12-25 19:00",
   "2026-12-25 20:30",
   "2026-12-26 07:30",
   "2026-12-26 09:00",
@@ -4759,9 +4770,10 @@
   "2027-01-01 09:00",
   "2027-01-01 10:30",
   "2027-01-01 12:00",
-  "2027-01-01 13:30"
+  "2027-01-01 13:30",
+  "2027-01-01 15:30"
  ],
- "n": 401,
+ "n": 402,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
