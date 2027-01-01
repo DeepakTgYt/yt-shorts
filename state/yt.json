@@ -130,7 +130,8 @@
   "https://t.me/Railway_Job_Notification_Quiz/1113",
   "https://t.me/Army_Agniveer_Bharti_Alert/1062",
   "https://t.me/SSC_Job_Alert/1136",
-  "https://t.me/Railway_Job_Notification_Quiz/1126"
+  "https://t.me/Railway_Job_Notification_Quiz/1126",
+  "https://t.me/SSC_Job_Alert/1139"
  ],
  "used_q": [
   82,
@@ -1847,16 +1848,25 @@
     "railway"
    ],
    "t": "2026-12-31"
+  },
+  {
+   "n": 0,
+   "w": [
+    "2025",
+    "appointment",
+    "assistant",
+    "candidates",
+    "competitive",
+    "departmental",
+    "examination",
+    "grade",
+    "limited",
+    "list"
+   ],
+   "t": "2027-01-01"
   }
  ],
  "log": [
-  [
-   "2026-11-18T13:32+05:30",
-   "quiz",
-   "ssc",
-   "36221IQI-Mw",
-   "bold"
-  ],
   [
    "2026-11-18T17:32+05:30",
    "limit",
@@ -4649,10 +4659,16 @@
    "ssc",
    "ZQk33nmexGc",
    "neon"
+  ],
+  [
+   "2027-01-01T09:09+05:30",
+   "update",
+   "ssc",
+   "4REbQ_UMh_A",
+   "paper"
   ]
  ],
  "slots": [
-  "2026-12-25 12:00",
   "2026-12-25 13:30",
   "2026-12-25 15:30",
   "2026-12-25 17:30",
@@ -4711,9 +4727,10 @@
   "2026-12-31 17:30",
   "2026-12-31 19:00",
   "2026-12-31 20:30",
-  "2027-01-01 07:30"
+  "2027-01-01 07:30",
+  "2027-01-01 09:00"
  ],
- "n": 397,
+ "n": 398,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
