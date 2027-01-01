@@ -134,7 +134,8 @@
   "https://t.me/SSC_Job_Alert/1139",
   "https://t.me/SSC_Job_Alert/1138",
   "https://t.me/Army_Agniveer_Bharti_Alert/1078",
-  "https://t.me/Army_Agniveer_Bharti_Alert/1081"
+  "https://t.me/Army_Agniveer_Bharti_Alert/1081",
+  "https://t.me/Railway_Job_Notification_Quiz/1144"
  ],
  "used_q": [
   82,
@@ -1909,16 +1910,21 @@
     "result"
    ],
    "t": "2027-01-01"
+  },
+  {
+   "n": 0,
+   "w": [
+    "dfccil",
+    "employee",
+    "railway",
+    "retired",
+    "vacancy",
+    "walkin"
+   ],
+   "t": "2027-01-01"
   }
  ],
  "log": [
-  [
-   "2026-11-19T12:08+05:30",
-   "quiz",
-   "ssc",
-   "N4tZn5wlxFo",
-   "bold"
-  ],
   [
    "2026-11-19T13:39+05:30",
    "quiz",
@@ -4711,10 +4717,16 @@
    "army",
    "OgGuZ23f94c",
    "bold"
+  ],
+  [
+   "2027-01-01T20:42+05:30",
+   "vacancy",
+   "railway",
+   "W6Z3r5ERhXg",
+   "ocean"
   ]
  ],
  "slots": [
-  "2026-12-26 09:00",
   "2026-12-26 10:30",
   "2026-12-26 12:00",
   "2026-12-26 13:30",
@@ -4773,9 +4785,10 @@
   "2027-01-01 13:30",
   "2027-01-01 15:30",
   "2027-01-01 17:30",
-  "2027-01-01 19:00"
+  "2027-01-01 19:00",
+  "2027-01-01 20:30"
  ],
- "n": 404,
+ "n": 405,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
