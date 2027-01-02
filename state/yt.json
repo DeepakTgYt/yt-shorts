@@ -136,7 +136,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/1078",
   "https://t.me/Army_Agniveer_Bharti_Alert/1081",
   "https://t.me/Railway_Job_Notification_Quiz/1144",
-  "https://t.me/SSC_Job_Alert/1161"
+  "https://t.me/SSC_Job_Alert/1161",
+  "https://t.me/Army_Agniveer_Bharti_Alert/1097"
  ],
  "used_q": [
   82,
@@ -1936,16 +1937,25 @@
     "test"
    ],
    "t": "2027-01-02"
+  },
+  {
+   "n": 0,
+   "w": [
+    "cisf",
+    "cisfrectt",
+    "constable",
+    "dcpo",
+    "download",
+    "driver",
+    "exam",
+    "gov",
+    "out",
+    "pdf"
+   ],
+   "t": "2027-01-02"
   }
  ],
  "log": [
-  [
-   "2026-11-19T17:36+05:30",
-   "quiz",
-   "ssc",
-   "9PqCKBRHV2U",
-   "neon"
-  ],
   [
    "2026-11-19T19:06+05:30",
    "quiz",
@@ -4738,10 +4748,16 @@
    "ssc",
    "wg4kOavHFdM",
    "neon"
+  ],
+  [
+   "2027-01-02T10:38+05:30",
+   "update",
+   "army",
+   "iNcAHggpgzg",
+   "paper"
   ]
  ],
  "slots": [
-  "2026-12-26 13:30",
   "2026-12-26 15:30",
   "2026-12-26 17:30",
   "2026-12-26 19:00",
@@ -4800,9 +4816,10 @@
   "2027-01-01 19:00",
   "2027-01-01 20:30",
   "2027-01-02 07:30",
-  "2027-01-02 09:00"
+  "2027-01-02 09:00",
+  "2027-01-02 10:30"
  ],
- "n": 407,
+ "n": 408,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
