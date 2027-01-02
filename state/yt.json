@@ -139,7 +139,9 @@
   "https://t.me/SSC_Job_Alert/1161",
   "https://t.me/Army_Agniveer_Bharti_Alert/1097",
   "https://t.me/SSC_Job_Alert/1162",
-  "https://t.me/SSC_Job_Alert/1158"
+  "https://t.me/SSC_Job_Alert/1158",
+  "https://t.me/SSC_Job_Alert/1167",
+  "https://t.me/Railway_Job_Notification_Quiz/1152"
  ],
  "used_q": [
   82,
@@ -1982,16 +1984,25 @@
     "notice"
    ],
    "t": "2027-01-02"
+  },
+  {
+   "n": 0,
+   "w": [
+    "admit",
+    "categories",
+    "cen",
+    "city",
+    "details",
+    "download",
+    "exam",
+    "intimation",
+    "isolated",
+    "out"
+   ],
+   "t": "2027-01-02"
   }
  ],
  "log": [
-  [
-   "2026-11-20T09:06+05:30",
-   "quiz",
-   "ssc",
-   "8Fzkr1vJ6Gs",
-   "classic"
-  ],
   [
    "2026-11-20T10:40+05:30",
    "vacancy",
@@ -4784,10 +4795,16 @@
    "ssc",
    "4Tp8plX-H3E",
    "classic"
+  ],
+  [
+   "2027-01-02T17:39+05:30",
+   "update",
+   "railway",
+   "STO7_mlqOIo",
+   "neon"
   ]
  ],
  "slots": [
-  "2026-12-26 20:30",
   "2026-12-27 07:30",
   "2026-12-27 09:00",
   "2026-12-27 10:30",
@@ -4846,9 +4863,10 @@
   "2027-01-02 10:30",
   "2027-01-02 12:00",
   "2027-01-02 13:30",
-  "2027-01-02 15:30"
+  "2027-01-02 15:30",
+  "2027-01-02 17:30"
  ],
- "n": 411,
+ "n": 412,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
