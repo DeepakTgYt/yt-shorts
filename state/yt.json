@@ -137,7 +137,8 @@
   "https://t.me/Army_Agniveer_Bharti_Alert/1081",
   "https://t.me/Railway_Job_Notification_Quiz/1144",
   "https://t.me/SSC_Job_Alert/1161",
-  "https://t.me/Army_Agniveer_Bharti_Alert/1097"
+  "https://t.me/Army_Agniveer_Bharti_Alert/1097",
+  "https://t.me/SSC_Job_Alert/1162"
  ],
  "used_q": [
   82,
@@ -1954,16 +1955,25 @@
     "pdf"
    ],
    "t": "2027-01-02"
+  },
+  {
+   "n": 0,
+   "w": [
+    "advertised",
+    "assistant",
+    "code",
+    "corrigendum",
+    "examination",
+    "junior",
+    "legal",
+    "notice",
+    "nr11526",
+    "phase"
+   ],
+   "t": "2027-01-02"
   }
  ],
  "log": [
-  [
-   "2026-11-19T20:44+05:30",
-   "vacancy",
-   "bihar",
-   "A5Nd0XmMTek",
-   "bold"
-  ],
   [
    "2026-11-20T07:36+05:30",
    "quiz",
@@ -4756,10 +4766,16 @@
    "ssc",
    "tL2fUuLAvfU",
    "bold"
+  ],
+  [
+   "2027-01-02T13:39+05:30",
+   "update",
+   "ssc",
+   "j6SYbgySIRg",
+   "ocean"
   ]
  ],
  "slots": [
-  "2026-12-26 17:30",
   "2026-12-26 19:00",
   "2026-12-26 20:30",
   "2026-12-27 07:30",
@@ -4818,9 +4834,10 @@
   "2027-01-02 07:30",
   "2027-01-02 09:00",
   "2027-01-02 10:30",
-  "2027-01-02 12:00"
+  "2027-01-02 12:00",
+  "2027-01-02 13:30"
  ],
- "n": 409,
+ "n": 410,
  "channel_url": "https://www.youtube.com/@jobnotificationquiz",
  "welcome_vid": "DdmnU_TUmGg",
  "upload_block_until": "2026-12-26T21:36+05:30"
